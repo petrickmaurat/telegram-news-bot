@@ -1,7 +1,7 @@
 {
-  "cached": 593,
+  "cached": 5,
   "collection": {
-    "entries": 8925,
+    "entries": 7910,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202611271029.37928445170@smtp-relay.mailin.fr>",
-    "sent_at": 1795775397.3162744,
-    "status": "enviado"
-  },
-  "generated_at": 1795775350.1138976,
+  "generated_at": 1796034261.6359227,
   "google_links_pending": 0,
-  "needs_evaluation": 414,
+  "needs_evaluation": 523,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 549,
-      "insuficiente": 425,
-      "trecho_disponivel": 33
+      "artigo_completo": 287,
+      "insuficiente": 225,
+      "trecho_disponivel": 16
     },
     "selected": {
       "artigo_completo": 9,
-      "artigo_lido_pelo_modelo": 1,
-      "trecho_limitado_final": 2
+      "artigo_lido_pelo_modelo": 2,
+      "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "14efd129fa336091726c00d069f6d597aaf8e58fdbb241cbb561326ddaed6219",
+  "request_sha256": "a3940081220e50b3dbb08126c1e61c8cd58a157e05e0d6f2106af035b0bbb1df",
   "selected": [
     {
-      "assunto": "porto-acu-termica-datacenters",
-      "id": "e549250e905a7fed5ac6",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/porto-do-acu-negocia-nova-termica-e-avanca-na-atracao-de-data-centers/",
-      "titulo": "Porto do Açu negocia nova térmica e avança na atração de data centers",
-      "topico": "data_center"
-    },
-    {
       "assunto": "redata",
-      "id": "7e0917f085567b84da70",
-      "link": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/26/decreto-redata-trava-prazo-desconto-risco",
-      "titulo": "Decreto do Redata trava e põe prazo de desconto em risco",
+      "id": "3eafeaae8e8985527c45",
+      "link": "https://convergenciadigital.com.br/governo/artur-coimbra-fomento-a-industria-local-nao-pode-impedir-aporte-de-curto-prazo-nos-data-centers/",
+      "titulo": "Artur Coimbra: Fomento à indústria local não pode impedir aporte de curto prazo nos data centers",
       "topico": "data_center"
     },
     {
-      "assunto": "atibaia-datacenter",
-      "id": "38e7705c54f16da48692",
-      "link": "https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml",
-      "titulo": "Data center de R$ 3 bi em Atibaia mobiliza órgãos federais, enquanto prefeitura nega ter recebido projeto",
+      "assunto": "ibs-data-centers",
+      "id": "a544156f294071cb602c",
+      "link": "https://congressoemfoco.com.br/noticia/131843/dani-cunha-propoe-destinar-ibs-aos-municipios-que-abrigam-data-centers",
+      "titulo": "Dani Cunha propõe destinar IBS aos municípios que abrigam data centers",
       "topico": "data_center"
     },
     {
-      "assunto": "aurora-colorado-moratoria-datacenter",
-      "id": "8de5af9b4fe6719aa760",
-      "link": "https://datacenterdynamics.com/en/news/vantage-drops-plans-for-trident-data-center-after-colorados-aurora-city-passes-moratorium/",
-      "titulo": "Vantage drops plans for Trident data center after Colorado's Aurora City passes moratorium",
+      "assunto": "anatel-espectro-contrapartida",
+      "id": "cdc5e3a30a8b49faff73",
+      "link": "https://telesintese.com.br/freire-defende-contrapartidas-de-infraestrutura-digital-na-oferta-de-espectro/",
+      "titulo": "Freire defende contrapartidas de infraestrutura digital na oferta de espectro",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "ferc-grid-cost-datacenters",
+      "id": "1da0769fe1f4a3ac9914",
+      "link": "https://datacenters.economictimes.indiatimes.com/news/policy-land-power/data-centers-face-increased-grid-upgrade-cost-responsibility/136279516",
+      "titulo": "Data centers face increased grid upgrade cost responsibility",
       "topico": "data_center"
     },
     {
       "assunto": "leilao-baterias",
-      "id": "bbb99a464264e2994429",
-      "link": "https://valor.globo.com/brasil/noticia/2026/11/26/cmn-reduz-taxa-do-fundo-clima-para-projetos-de-armazenamento-de-energia-com-baterias-produzidas-no-pas.ghtml",
-      "titulo": "CMN reduz taxa do Fundo Clima para projetos de armazenamento de energia com baterias produzidas no país",
+      "id": "6020202c048524e85e3a",
+      "link": "https://valor.globo.com/google/amp/publicacoes/especiais/revista-inovacao/noticia/2026/11/30/baterias-ganham-forca-com-leiloes-e-perspectiva-de-investimentos-bilionarios.ghtml",
+      "titulo": "Baterias ganham força com leilões e perspectiva de investimentos bilionários",
       "topico": "baterias"
     },
     {
-      "assunto": "bndes-credito-leilao-baterias",
-      "id": "315d80b058c2fae61dc1",
-      "link": "https://megawhat.uol.com.br/armazenamento/bndes-flexibiliza-credito-para-baterias-e-podera-financiar-ate-80-dos-projetos/",
-      "titulo": "BNDES flexibiliza crédito para baterias e poderá financiar até 80% dos projetos",
+      "assunto": "aneel-recursos-leilao-baterias",
+      "id": "5f1b7e7730b721e9cf98",
+      "link": "https://megawhat.uol.com.br/armazenamento/empresas-recorrem-a-aneel-para-evitar-exclusao-de-projetos-em-leiloes-de-baterias/",
+      "titulo": "Empresas recorrem à Aneel para evitar exclusão de projetos em leilões de baterias",
       "topico": "baterias"
     },
     {
-      "assunto": "bateria-sem-metais-raros",
-      "id": "b602b52dcdfba3485a09",
-      "link": "https://valor.globo.com/empresas/noticia/2026/11/27/suzuki-aposta-em-baterias-sem-metais-raros-diante-de-riscos-no-fornecimento-pela-china.ghtml",
-      "titulo": "Suzuki aposta em baterias sem metais raros diante de riscos no fornecimento pela China",
+      "assunto": "japao-financiamento-baterias",
+      "id": "e30f4e4178ef82f2d9b9",
+      "link": "https://ess-news.com/2026/11/27/japan-battery-financing-adapts-to-inflation-linked-capacity-contracts/",
+      "titulo": "Japan battery financing adapts to inflation-linked capacity contracts",
       "topico": "baterias"
     },
     {
-      "assunto": "eua-financiamento-baterias",
-      "id": "927b87492da7c3345ff6",
-      "link": "https://theinformation.com/newsletters/the-electric/new-congress-will-likely-restore-billions-funding-battery-startups",
-      "titulo": "The New Congress Will Likely Restore Billions in Funding For Battery Startups",
+      "assunto": "byd-blade-battery",
+      "id": "addb3603261bbbf4fad7",
+      "link": "https://starnewskorea.com/en/business-life/2026/11/29/2026112911122845107",
+      "titulo": "[2026 Guangzhou] Charging to 97% in 12 minutes despite -30 degree extreme cold… BYD demonstrates '2nd-generation Blade Battery' on site",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce-explicativo",
-      "id": "6de7c337263f94faa5d4",
-      "link": "https://capitalreset.uol.com.br/carbono/co2-na-conta-tudo-que-voce-precisa-saber-sobre-os-mercados-de-carbono/",
-      "titulo": "CO2 na conta: tudo que você precisa saber sobre os mercados de carbono",
+      "assunto": "careg-sbce-regulamentacao",
+      "id": "133b0995330c4f706672",
+      "link": "https://legal500.com/intelligence/brazil/environment/ministry-of-finance-regulates-the-regulatory-affairs-chamber-of-the-brazilian-emissions-trading-system",
+      "titulo": "Ministry Of Finance Regulates The Regulatory Affairs Chamber Of The Brazilian Emissions Trading System",
       "topico": "carbono"
     },
     {
-      "assunto": "cop31-contabilidade-carbono",
-      "id": "f953cc581f8642c05137",
-      "link": "https://ey.com/pt_br/newsroom/2026/11/cop31-competitividade-mercado-carbono-depende-padrao-global-contabilidade",
-      "titulo": "COP31: Competitividade do mercado de carbono depende de padrão global de contabilidade",
+      "assunto": "consultas-publicas-mercado-carbono",
+      "id": "dab8c207cc17101f20f1",
+      "link": "https://acreagora.com/2026/11/30/mercado-de-carbono-tera-duas-consultas-publicas-com-prazo-ate-29-de-janeiro/",
+      "titulo": "Mercado de carbono terá duas consultas públicas com prazo até 29 de janeiro - Acre Agora",
       "topico": "carbono"
     },
     {
-      "assunto": "caatinga-remocoes-carbono",
-      "id": "3100152521cc2c132776",
-      "link": "https://gov.br/sudene/pt-br/assuntos/noticias/caatinga-responde-por-40-das-remocoes-de-gases-de-efeito-estufa-no-brasil-e-amplia-potencial-no-mercado-de-carbono-brasileiro",
-      "titulo": "Caatinga responde por 40% das remoções de gases de efeito estufa no Brasil e amplia potencial no mercado de carbono brasileiro",
+      "assunto": "brasil-itmo-exportacao",
+      "id": "c5def74ad69f33fd1595",
+      "link": "https://carbon-pulse.com/575983/",
+      "titulo": "Brazil pursues ‘neutral’ accounting approach to ITMO exports, official says",
       "topico": "carbono"
     },
     {
-      "assunto": "nz-ets-reforma",
-      "id": "345c709852773004b4e6",
-      "link": "https://interest.co.nz/public-policy/141237/motu-research-report-eyes-emissions-trading-scheme-solutions-could-work-better",
-      "titulo": "‘Our emissions trading system was designed for a world that no longer exists’",
+      "assunto": "eu-ets-aviacao-expansao-oposicao",
+      "id": "d34eaffd702d13ee2e66",
+      "link": "https://aviation.direct/en/staaten-aus-dem-nahen-osten-und-der-tuerkei-widersprechen-geplanter-ausweitung-des-eu-emissionshandels-ab-2029",
+      "titulo": "Middle Eastern and Turkish states oppose planned expansion of the EU emissions trading scheme from 2029",
       "topico": "carbono"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 27/11 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 30/11 (manhã)",
   "truncated": {}
 }
