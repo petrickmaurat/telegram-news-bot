@@ -1,7 +1,7 @@
 {
-  "cached": 5,
+  "cached": 221,
   "collection": {
-    "entries": 7910,
+    "entries": 8398,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,113 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202611301025.90230448904@smtp-relay.mailin.fr>",
-    "sent_at": 1796034311.210229,
-    "status": "enviado"
-  },
-  "generated_at": 1796034261.6359227,
+  "generated_at": 1796120974.361596,
   "google_links_pending": 0,
-  "needs_evaluation": 523,
+  "needs_evaluation": 457,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 287,
-      "insuficiente": 225,
-      "trecho_disponivel": 16
+      "artigo_completo": 374,
+      "insuficiente": 286,
+      "trecho_disponivel": 18
     },
     "selected": {
-      "artigo_completo": 9,
-      "artigo_lido_pelo_modelo": 2,
-      "trecho_limitado_final": 1
+      "artigo_completo": 8,
+      "artigo_lido_pelo_modelo": 1,
+      "trecho_disponivel": 1,
+      "trecho_limitado_final": 2
     }
   },
-  "request_sha256": "a3940081220e50b3dbb08126c1e61c8cd58a157e05e0d6f2106af035b0bbb1df",
+  "request_sha256": "d8b25adb226cd908ca13fe4e6703f2789b64eabc2d04aee2c4736fb7e98f174c",
   "selected": [
     {
-      "assunto": "redata",
-      "id": "3eafeaae8e8985527c45",
-      "link": "https://convergenciadigital.com.br/governo/artur-coimbra-fomento-a-industria-local-nao-pode-impedir-aporte-de-curto-prazo-nos-data-centers/",
-      "titulo": "Artur Coimbra: Fomento à indústria local não pode impedir aporte de curto prazo nos data centers",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "ibs-data-centers",
-      "id": "a544156f294071cb602c",
-      "link": "https://congressoemfoco.com.br/noticia/131843/dani-cunha-propoe-destinar-ibs-aos-municipios-que-abrigam-data-centers",
-      "titulo": "Dani Cunha propõe destinar IBS aos municípios que abrigam data centers",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "anatel-espectro-contrapartida",
-      "id": "cdc5e3a30a8b49faff73",
-      "link": "https://telesintese.com.br/freire-defende-contrapartidas-de-infraestrutura-digital-na-oferta-de-espectro/",
-      "titulo": "Freire defende contrapartidas de infraestrutura digital na oferta de espectro",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "ferc-grid-cost-datacenters",
-      "id": "1da0769fe1f4a3ac9914",
-      "link": "https://datacenters.economictimes.indiatimes.com/news/policy-land-power/data-centers-face-increased-grid-upgrade-cost-responsibility/136279516",
-      "titulo": "Data centers face increased grid upgrade cost responsibility",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "leilao-baterias",
-      "id": "6020202c048524e85e3a",
-      "link": "https://valor.globo.com/google/amp/publicacoes/especiais/revista-inovacao/noticia/2026/11/30/baterias-ganham-forca-com-leiloes-e-perspectiva-de-investimentos-bilionarios.ghtml",
-      "titulo": "Baterias ganham força com leilões e perspectiva de investimentos bilionários",
+      "assunto": "leilao-baterias-custeio-stf",
+      "id": "d3010f70f7ed4c94348d",
+      "link": "https://valor.globo.com/empresas/noticia/2026/11/30/zanin-nega-medida-cautelar-contra-regra-para-custeio-do-leilao-de-baterias.ghtml",
+      "titulo": "Zanin nega medida cautelar contra regra para custeio no leilão de baterias | Empresas",
       "topico": "baterias"
     },
     {
-      "assunto": "aneel-recursos-leilao-baterias",
-      "id": "5f1b7e7730b721e9cf98",
-      "link": "https://megawhat.uol.com.br/armazenamento/empresas-recorrem-a-aneel-para-evitar-exclusao-de-projetos-em-leiloes-de-baterias/",
-      "titulo": "Empresas recorrem à Aneel para evitar exclusão de projetos em leilões de baterias",
+      "assunto": "industria-baterias-conteudo-local",
+      "id": "b8c503f2f18080125607",
+      "link": "https://valor.globo.com/google/amp/publicacoes/especiais/energia-geracao-transmissao-e-distribuicao/noticia/2026/11/30/industria-de-baterias-se-prepara-para-mercado-de-longo-prazo.ghtml",
+      "titulo": "Indústria de baterias se prepara para mercado de longo prazo",
       "topico": "baterias"
     },
     {
-      "assunto": "japao-financiamento-baterias",
-      "id": "e30f4e4178ef82f2d9b9",
-      "link": "https://ess-news.com/2026/11/27/japan-battery-financing-adapts-to-inflation-linked-capacity-contracts/",
-      "titulo": "Japan battery financing adapts to inflation-linked capacity contracts",
+      "assunto": "bateria-litio-metal-separador-carga-rapida",
+      "id": "a3c5509f297564aa7ec1",
+      "link": "https://electronicdesign.com/markets/automotive/article/55421909/electronic-design-lithium-metal-battery-separator-maintains-94-capacity-after-100-fast-charges",
+      "titulo": "Lithium-Metal Battery Separator Maintains 94% Capacity After 100 Fast Charges",
       "topico": "baterias"
     },
     {
-      "assunto": "byd-blade-battery",
-      "id": "addb3603261bbbf4fad7",
-      "link": "https://starnewskorea.com/en/business-life/2026/11/29/2026112911122845107",
-      "titulo": "[2026 Guangzhou] Charging to 97% in 12 minutes despite -30 degree extreme cold… BYD demonstrates '2nd-generation Blade Battery' on site",
+      "assunto": "corrida-bateria-estado-solido-automakers",
+      "id": "b3fd18107911872a8765",
+      "link": "https://goauto.com.au/news/general-news/solid-state-battery-race-gathers-pace/2026-12-01/101229.html",
+      "titulo": "Solid-state battery race gathers pace",
       "topico": "baterias"
     },
     {
-      "assunto": "careg-sbce-regulamentacao",
-      "id": "133b0995330c4f706672",
-      "link": "https://legal500.com/intelligence/brazil/environment/ministry-of-finance-regulates-the-regulatory-affairs-chamber-of-the-brazilian-emissions-trading-system",
-      "titulo": "Ministry Of Finance Regulates The Regulatory Affairs Chamber Of The Brazilian Emissions Trading System",
+      "assunto": "sbce-consultas-publicas-decretos",
+      "id": "6f8bb4ecf537b510bd49",
+      "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/fazenda-abre-mais-duas-consultas-para-colocar-mercado-de-carbono-de-pe-em-2027/",
+      "titulo": "Fazenda abre mais duas consultas para colocar mercado de carbono de pé em 2027",
       "topico": "carbono"
     },
     {
-      "assunto": "consultas-publicas-mercado-carbono",
-      "id": "dab8c207cc17101f20f1",
-      "link": "https://acreagora.com/2026/11/30/mercado-de-carbono-tera-duas-consultas-publicas-com-prazo-ate-29-de-janeiro/",
-      "titulo": "Mercado de carbono terá duas consultas públicas com prazo até 29 de janeiro - Acre Agora",
+      "assunto": "politica-carbono-brasil-opiniao",
+      "id": "c4ecf9d1e44e0730c21e",
+      "link": "https://valor.globo.com/opiniao/coluna/o-brasil-precisa-parar-de-se-sabotar-na-conta-do-carbono.ghtml",
+      "titulo": "O Brasil precisa parar de se sabotar na conta do carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "brasil-itmo-exportacao",
-      "id": "c5def74ad69f33fd1595",
-      "link": "https://carbon-pulse.com/575983/",
-      "titulo": "Brazil pursues ‘neutral’ accounting approach to ITMO exports, official says",
+      "assunto": "sbce-infraestrutura-b3",
+      "id": "c6e220a0837851f0f75a",
+      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-formaliza-parcerias-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-sao-paulo",
+      "titulo": "Fazenda formaliza parcerias e detalha infraestrutura do mercado regulado de carbono em São Paulo",
       "topico": "carbono"
     },
     {
-      "assunto": "eu-ets-aviacao-expansao-oposicao",
-      "id": "d34eaffd702d13ee2e66",
-      "link": "https://aviation.direct/en/staaten-aus-dem-nahen-osten-und-der-tuerkei-widersprechen-geplanter-ausweitung-des-eu-emissionshandels-ab-2029",
-      "titulo": "Middle Eastern and Turkish states oppose planned expansion of the EU emissions trading scheme from 2029",
+      "assunto": "eu-ets-reforma-irlanda",
+      "id": "55724e9ca467fc81af64",
+      "link": "https://bloomberg.com/news/articles/2026-11-29/ireland-floats-plan-to-bridge-eu-divide-on-carbon-market-reform",
+      "titulo": "Ireland Floats Plan to Bridge EU Divide on Carbon Market Reform",
       "topico": "carbono"
+    },
+    {
+      "assunto": "pl-2427-fundos-regionais-data-centers",
+      "id": "f6e1ba11786a5ed1e563",
+      "link": "https://eixos.com.br/politica/congresso/relator-propoe-fundos-garantidores-regionais-e-prioriza-data-centers-em-fips/",
+      "titulo": "Relator propõe fundos garantidores regionais e prioriza data centers em FIPs",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "iphan-licenca-arqueologica-dc-nordeste",
+      "id": "a29d6b1d91a529e82831",
+      "link": "https://telesintese.com.br/data-centers-da-eletrobras-e-da-santo-agostinho-avancam-no-nordeste/",
+      "titulo": "Data centers da Eletrobras e da Santo Agostinho avançam no Nordeste",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "keraunos-compute-expansao-dc",
+      "id": "d3260cc4eaef10d3ecf6",
+      "link": "https://datacenterdynamics.com/br/not%C3%ADcias/com-data-centers-acima-de-1-gw-no-brasil-neocloud-keraunos-compute-mira-at%C3%A9-750-mw-em-cinco-anos/",
+      "titulo": "Com data centers acima de 1 GW no Brasil, neocloud Keraunos Compute mira até 750 MW em cinco anos",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "queensland-suspende-dc-anthropic",
+      "id": "b281307ae150f9c64a00",
+      "link": "https://valor.globo.com/empresas/noticia/2026/11/30/estado-australiano-suspende-at-2027-anlise-de-projeto-de-grande-centro-de-dados-da-anthropic.ghtml",
+      "titulo": "Estado australiano suspende até 2027 análise de projeto de grande centro de dados da Anthropic",
+      "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 30/11 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 01/12 (manhã)",
   "truncated": {}
 }
