@@ -1,16 +1,15 @@
 {
-  "cached": 474,
+  "cached": 662,
   "collection": {
-    "entries": 8937,
-    "failed": 3,
+    "entries": 9460,
+    "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
-      "https://news.google.com/rss/search?q=%28CATL+OR+BYD+OR+%22EVE+Energy%22+OR+Gotion+OR+%22Hithium%22%29+%28battery+OR+batteries+OR+%22energy+storage%22%29+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
       "https://canalsolar.com.br/feed/"
     ],
-    "failure_ratio": 0.0141,
+    "failure_ratio": 0.0094,
     "invalid": 0,
-    "ok": 210,
+    "ok": 211,
     "queries": 213
   },
   "counts": {
@@ -28,116 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612021028.93786722113@smtp-relay.mailin.fr>",
-    "sent_at": 1796207303.793774,
-    "status": "enviado"
-  },
-  "generated_at": 1796207257.2381518,
+  "generated_at": 1796293685.0325282,
   "google_links_pending": 0,
-  "needs_evaluation": 488,
+  "needs_evaluation": 562,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 542,
-      "insuficiente": 389,
-      "trecho_disponivel": 31
+      "artigo_completo": 666,
+      "insuficiente": 519,
+      "trecho_disponivel": 38,
+      "trecho_limitado": 1
     },
     "selected": {
       "artigo_completo": 11,
       "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "b016c99a717729185b86f55a3444107809d3c1d8e6d4fff66ed7da6b8ce36e39",
+  "request_sha256": "9503712ae6f627c12cc13935b73cf046eceb33d25e1dbbbb6fe1d39bee29a616",
   "selected": [
     {
-      "assunto": "sbce",
-      "id": "9b5f6d504a2b1122aa5c",
-      "link": "https://valor.globo.com/opiniao/coluna/o-brasil-na-economia-global-do-carbono.ghtml",
-      "titulo": "O Brasil na economia global do carbono",
-      "topico": "carbono"
+      "assunto": "pl-3716-redata-curtailment",
+      "id": "7fb63f1b3b587f3ca217",
+      "link": "https://agenciainfra.com/blog/parecer-do-pl-das-baterias-amplia-compensacao-por-curtailment-e-muda-redata/",
+      "titulo": "Parecer do PL das baterias amplia compensação por curtailment e muda Redata",
+      "topico": "data_center"
     },
     {
-      "assunto": "exportacao-creditos-carbono-florestal",
-      "id": "77609bf1853b89616976",
-      "link": "https://clickpb.com.br/meio-ambiente/creditos-carbono-conservacao-florestal.html",
-      "titulo": "Créditos de carbono: lei permite venda florestal ao exterior",
-      "topico": "carbono"
+      "assunto": "plp-317-tributacao-data-centers",
+      "id": "27b4df6fa81e353f8b9b",
+      "link": "https://telesintese.com.br/camara-aprova-urgencia-para-pl-sobre-tributacao-de-data-centers-e-nuvem/",
+      "titulo": "Câmara aprova urgência para PL sobre tributação de data centers e nuvem",
+      "topico": "data_center"
     },
     {
-      "assunto": "creditos-carbono-areas-preservadas",
-      "id": "8059a9116a68d0b7e7da",
-      "link": "https://campograndenews.com.br/podcast/news-e-negocios/rodrigo-lourenco-fala-sobre-o-potencial-do-credito-de-carbono-em-ms",
-      "titulo": "Crédito de carbono: como MS pode lucrar com áreas preservadas",
-      "topico": "carbono"
+      "assunto": "leilao-energia-2027-nordeste-datacenters",
+      "id": "f74ca8221a174e646d62",
+      "link": "https://telesintese.com.br/leilao-de-energia-de-2027-inclui-obras-para-data-centers-no-nordeste/",
+      "titulo": "Leilão de energia de 2027 inclui obras para data centers no Nordeste",
+      "topico": "data_center"
     },
     {
-      "assunto": "imo-taxacao-emissoes-navios",
-      "id": "ed1318bbbae3bb015e40",
-      "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/guerra-petroleo-e-disputa-por-combustiveis-complicam-descarbonizacao-dos-navios/",
-      "titulo": "Guerra, petróleo e disputa por combustíveis complicam descarbonização dos navios",
-      "topico": "carbono"
+      "assunto": "congress-energy-permitting-law",
+      "id": "d5d4f3b9256d45f785a6",
+      "link": "https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/",
+      "titulo": "Congress approves milestone legislation to super charge data center growth, renewable energy, and fossil fuels",
+      "topico": "data_center"
     },
     {
       "assunto": "leilao-baterias",
-      "id": "80b00e83a5e4e25c2d6d",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/01/edp-descarta-participacao-em-leilao-de-baterias-do-governo-federal.ghtml",
-      "titulo": "EDP descarta participação em leilão de baterias do governo federal",
+      "id": "9f9d46ac5869f96784e8",
+      "link": "https://agenciainfra.com/blog/governo-contrata-217-gw-de-potencia-e-r-149-bi-em-leilao-de-baterias/",
+      "titulo": "Governo contrata 2,17 GW de potência e R$ 14,9 bi em leilão de baterias",
       "topico": "baterias"
     },
     {
-      "assunto": "regras-transmissao-baterias",
-      "id": "bdbeb7f166b7a4424065",
-      "link": "https://megawhat.uol.com.br/armazenamento/baterias-terao-regras-especificas-para-acesso-a-transmissao-em-2027/",
-      "titulo": "Baterias terão regras específicas para acesso à transmissão em 2027",
+      "assunto": "pl-baterias-custeio-rateio",
+      "id": "64dccc509057de09051d",
+      "link": "https://valor.globo.com/politica/noticia/2026/12/02/relator-propoe-incluir-consumidores-no-rateio-da-contratacao-de-baterias.ghtml",
+      "titulo": "Relator propõe incluir consumidores no rateio da contratação de baterias",
       "topico": "baterias"
     },
     {
-      "assunto": "baterias-manufatura-eua-tarifas",
-      "id": "3c7ab177903b8831686c",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/02/toyota-passar-a-usar-baterias-para-veculos-eltricos-fabricadas-nos-eua-a-partir-de-2027.ghtml",
+      "assunto": "preco-baterias-bnef-2026",
+      "id": "59f4677a98d0e5f9ee3c",
+      "link": "https://energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
+      "titulo": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "toyota-baterias-fabricadas-eua",
+      "id": "e3d6259c844293cd5286",
+      "link": "https://valor.globo.com/google/amp/empresas/noticia/2026/12/02/toyota-passar-a-usar-baterias-para-veculos-eltricos-fabricadas-nos-eua-a-partir-de-2027.ghtml",
       "titulo": "Toyota passará a usar baterias para veículos elétricos fabricadas nos EUA a partir de 2027",
       "topico": "baterias"
     },
     {
-      "assunto": "flow-battery-eraring",
-      "id": "1032d637f6d046c9d8e0",
-      "link": "https://newshub.medianet.com.au/2026/12/first-of-its-kind-eight-hour-flow-battery-begins-operation-at-eraring/184956/",
-      "titulo": "First-of-its-kind eight-hour flow battery begins operation at Eraring",
-      "topico": "baterias"
+      "assunto": "sbce",
+      "id": "d720af9e086a2f868adb",
+      "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/mercado-regulado-de-carbono-pode-comecar-com-cotas-gratuitas-no-brasil/",
+      "titulo": "Mercado regulado de carbono pode começar com cotas gratuitas no Brasil",
+      "topico": "carbono"
     },
     {
-      "assunto": "parana-lei-incentivo-datacenter",
-      "id": "3c442d2ee6c916054670",
-      "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/assembleia-do-parana-aprova-projeto-de-incentivo-a-data-centers/",
-      "titulo": "Assembleia do Paraná aprova projeto de incentivo a data centers",
-      "topico": "data_center"
+      "assunto": "redd-tocantins-justica",
+      "id": "85c583006655a6a44902",
+      "link": "https://conexaoto.com.br/2026/12/02/dpe-renap-e-movimentos-sociais-acionam-a-justica-pela-suspensao-do-redd-no-tocantins",
+      "titulo": "DPE, Renap e movimentos sociais acionam a Justiça pela suspensão do REDD+ no Tocantins",
+      "topico": "carbono"
     },
     {
-      "assunto": "energia-risco-investimento-datacenter-br",
-      "id": "c0f661a7384e144b8250",
-      "link": "https://brazileconomy.com.br/empresas/2026/12/falta-de-energia-pode-matar-a-disputa-dos-data-centers-no-brasil/",
-      "titulo": "Falta de energia pode matar a disputa e os investimentos dos data centers no Brasil",
-      "topico": "data_center"
+      "assunto": "cvm-conferencia-mercado-carbono",
+      "id": "311d4abf908d33214970",
+      "link": "https://gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/palestra-internacional-e-debate-sobre-mercado-de-carbono-encerram-segundo-dia-da-conferencia-de-50-anos-da-cvm",
+      "titulo": "Palestra internacional e debate sobre mercado de carbono encerram segundo dia da Conferência de 50 anos da CVM",
+      "topico": "carbono"
     },
     {
-      "assunto": "serpro-datacenter-reforma-tributaria",
-      "id": "0f6f6b8901ee10a5808d",
-      "link": "https://telesintese.com.br/serpro-investira-r-3-bilhoes-em-dois-novos-data-centers-ate-2028/",
-      "titulo": "Serpro investirá R$ 3 bilhões em dois novos data centers até 2028",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "noruega-pausa-conexoes-datacenter",
-      "id": "9b7b81b30883b14b7f4a",
-      "link": "https://terra.com.br/byte/a-ia-precisa-de-tanta-eletricidade-que-a-noruega-decidiu-pisar-no-freio-nem-mesmo-ter-energia-barata-garante-poder-construir-mais-data-centers,83847bfd0bdb53e997c85293389a17c178vedbpy.html",
-      "titulo": "A IA precisa de tanta eletricidade que a Noruega decidiu pisar no freio: nem mesmo ter energia barata garante poder construir mais data centers",
-      "topico": "data_center"
+      "assunto": "cbam-ue",
+      "id": "68f47e61290efc29fde5",
+      "link": "https://capitalreset.uol.com.br/carbono/cbam-europa-amplia-imposto-de-carbono-para-e-265-bi-em-importacoes/",
+      "titulo": "CBAM: Europa amplia imposto de carbono para € 265 bi em importações",
+      "topico": "carbono"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 02/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 03/12 (manhã)",
   "truncated": {}
 }
