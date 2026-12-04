@@ -1,7 +1,7 @@
 {
-  "cached": 662,
+  "cached": 714,
   "collection": {
-    "entries": 9460,
+    "entries": 9223,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,113 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612031029.41751826009@smtp-relay.mailin.fr>",
-    "sent_at": 1796293744.7526293,
-    "status": "enviado"
-  },
-  "generated_at": 1796293685.0325282,
+  "generated_at": 1796379952.2611034,
   "google_links_pending": 0,
-  "needs_evaluation": 562,
+  "needs_evaluation": 556,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 666,
-      "insuficiente": 519,
-      "trecho_disponivel": 38,
+      "artigo_completo": 704,
+      "insuficiente": 520,
+      "trecho_disponivel": 45,
       "trecho_limitado": 1
     },
     "selected": {
-      "artigo_completo": 11,
-      "trecho_limitado_final": 1
+      "artigo_completo": 8,
+      "trecho_disponivel": 2,
+      "trecho_limitado_final": 2
     }
   },
-  "request_sha256": "9503712ae6f627c12cc13935b73cf046eceb33d25e1dbbbb6fe1d39bee29a616",
+  "request_sha256": "f958d2b34b1944a399db02dc1803e102ebb3741527b756b8ba3a7a534dc5d31e",
   "selected": [
     {
-      "assunto": "pl-3716-redata-curtailment",
-      "id": "7fb63f1b3b587f3ca217",
-      "link": "https://agenciainfra.com/blog/parecer-do-pl-das-baterias-amplia-compensacao-por-curtailment-e-muda-redata/",
-      "titulo": "Parecer do PL das baterias amplia compensação por curtailment e muda Redata",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "plp-317-tributacao-data-centers",
-      "id": "27b4df6fa81e353f8b9b",
-      "link": "https://telesintese.com.br/camara-aprova-urgencia-para-pl-sobre-tributacao-de-data-centers-e-nuvem/",
-      "titulo": "Câmara aprova urgência para PL sobre tributação de data centers e nuvem",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "leilao-energia-2027-nordeste-datacenters",
-      "id": "f74ca8221a174e646d62",
-      "link": "https://telesintese.com.br/leilao-de-energia-de-2027-inclui-obras-para-data-centers-no-nordeste/",
-      "titulo": "Leilão de energia de 2027 inclui obras para data centers no Nordeste",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "congress-energy-permitting-law",
-      "id": "d5d4f3b9256d45f785a6",
-      "link": "https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/",
-      "titulo": "Congress approves milestone legislation to super charge data center growth, renewable energy, and fossil fuels",
-      "topico": "data_center"
-    },
-    {
       "assunto": "leilao-baterias",
-      "id": "9f9d46ac5869f96784e8",
-      "link": "https://agenciainfra.com/blog/governo-contrata-217-gw-de-potencia-e-r-149-bi-em-leilao-de-baterias/",
-      "titulo": "Governo contrata 2,17 GW de potência e R$ 14,9 bi em leilão de baterias",
+      "id": "b3ae4e80db195a15e1e0",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/03/leilao-de-baterias-contrata-69-projetos-e-aportes-de-r-15-bi.ghtml",
+      "titulo": "Leilão de baterias contrata 69 projetos e aportes de R$ 15 bi",
       "topico": "baterias"
     },
     {
-      "assunto": "pl-baterias-custeio-rateio",
-      "id": "64dccc509057de09051d",
-      "link": "https://valor.globo.com/politica/noticia/2026/12/02/relator-propoe-incluir-consumidores-no-rateio-da-contratacao-de-baterias.ghtml",
-      "titulo": "Relator propõe incluir consumidores no rateio da contratação de baterias",
+      "assunto": "custeio-leilao-baterias",
+      "id": "709d067287fd764100ac",
+      "link": "https://eixos.com.br/politica/congresso/o-pl-3-716-e-os-leiloes-de-baterias-muda-quem-paga-nao-o-que-se-contrata/",
+      "titulo": "O PL 3.716 e os leilões de baterias: muda quem paga, não o que se contrata",
       "topico": "baterias"
     },
     {
-      "assunto": "preco-baterias-bnef-2026",
-      "id": "59f4677a98d0e5f9ee3c",
-      "link": "https://energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
-      "titulo": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
+      "assunto": "preco-baterias-global",
+      "id": "063e9b31b47a07e6e863",
+      "link": "https://energynews.pro/en/lithium-ion-battery-prices-hit-a-record-low-despite-metals-pressure",
+      "titulo": "Lithium-ion battery prices hit a record low despite metals pressure",
       "topico": "baterias"
     },
     {
-      "assunto": "toyota-baterias-fabricadas-eua",
-      "id": "e3d6259c844293cd5286",
-      "link": "https://valor.globo.com/google/amp/empresas/noticia/2026/12/02/toyota-passar-a-usar-baterias-para-veculos-eltricos-fabricadas-nos-eua-a-partir-de-2027.ghtml",
-      "titulo": "Toyota passará a usar baterias para veículos elétricos fabricadas nos EUA a partir de 2027",
+      "assunto": "gm-nova-quimica-bateria",
+      "id": "e8b42bbf2c18399570d6",
+      "link": "https://tradingview.com/news/reuters.com,2026:newsml_FWN47D1PK:0-general-motors-cfo-says-co-sees-savings-of-thousands-of-dollars-per-ev-within-two-years-with-new-battery-chemistry-ubs-conference/",
+      "titulo": "General Motors CFO Says Co Sees Savings Of 'Thousands Of Dollars' Per Ev Within Two Years With New Battery Chemistry- UBS Conference",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce",
-      "id": "d720af9e086a2f868adb",
-      "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/mercado-regulado-de-carbono-pode-comecar-com-cotas-gratuitas-no-brasil/",
-      "titulo": "Mercado regulado de carbono pode começar com cotas gratuitas no Brasil",
+      "assunto": "sbce-mrv-cronograma",
+      "id": "44d6b3efda58e5fb531c",
+      "link": "https://migalhas.com.br/depeso/469596/mercado-regulado-de-carbono-portaria-define-cronograma-de-mensuracao",
+      "titulo": "Mercado regulado de carbono: Portaria define cronograma de mensuração de emissões para setores do SBCE",
       "topico": "carbono"
     },
     {
-      "assunto": "redd-tocantins-justica",
-      "id": "85c583006655a6a44902",
-      "link": "https://conexaoto.com.br/2026/12/02/dpe-renap-e-movimentos-sociais-acionam-a-justica-pela-suspensao-do-redd-no-tocantins",
-      "titulo": "DPE, Renap e movimentos sociais acionam a Justiça pela suspensão do REDD+ no Tocantins",
+      "assunto": "sbce-cop31-projecao",
+      "id": "d1a8c3d6cfa2c9273afd",
+      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31",
+      "titulo": "Mercado regulado de carbono do Brasil ganha projeção na COP31 — Ministério da Fazenda",
       "topico": "carbono"
     },
     {
-      "assunto": "cvm-conferencia-mercado-carbono",
-      "id": "311d4abf908d33214970",
-      "link": "https://gov.br/cvm/pt-br/assuntos/noticias/2026/especial-50-anos-cvm/palestra-internacional-e-debate-sobre-mercado-de-carbono-encerram-segundo-dia-da-conferencia-de-50-anos-da-cvm",
-      "titulo": "Palestra internacional e debate sobre mercado de carbono encerram segundo dia da Conferência de 50 anos da CVM",
+      "assunto": "fgv-fazenda-acordo-sbce",
+      "id": "80252fdb8126fd08067d",
+      "link": "https://portal.fgv.br/noticias/fgv-e-ministerio-da-fazenda-firmam-acordo-de-cooperacao-para-apoiar-o-desenvolvimento-do-mercado-regulado-de-carbono",
+      "titulo": "FGV e Ministério da Fazenda firmam acordo para apoiar desenvolvimento do mercado regulado de carbono no Brasil",
       "topico": "carbono"
     },
     {
-      "assunto": "cbam-ue",
-      "id": "68f47e61290efc29fde5",
-      "link": "https://capitalreset.uol.com.br/carbono/cbam-europa-amplia-imposto-de-carbono-para-e-265-bi-em-importacoes/",
-      "titulo": "CBAM: Europa amplia imposto de carbono para € 265 bi em importações",
+      "assunto": "imo-taxacao-carbono-maritimo",
+      "id": "80925efb5a2f4831035b",
+      "link": "https://eixos.com.br/internacional/imo-adia-debate-sobre-adocao-de-taxa-de-carbono-para-transporte-maritimo/",
+      "titulo": "IMO adia debate sobre adoção de taxa de carbono para transporte marítimo",
       "topico": "carbono"
+    },
+    {
+      "assunto": "aneel-cloudhq-acesso-rede-paulinia",
+      "id": "3805931169094078128e",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/aneel-pede-extincao-de-acao-sobre-acesso-a-rede-de-data-centers-de-r-15-bi/",
+      "titulo": "Aneel pede extinção de ação sobre acesso à rede de data centers de R$ 15 bi",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "redata",
+      "id": "59be31a0ef4def8cb02c",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/relatorio-do-pl-3-716-amplia-ressarcimento-do-curtailment-e-exige-adicionalidade-no-redata/",
+      "titulo": "Relatório do PL 3.716 amplia ressarcimento do curtailment e exige adicionalidade no Redata",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "pl4133-incentivos-datacenters",
+      "id": "b8ac4a7b12a7c725a0d4",
+      "link": "https://sitepd.org.br/2026/12/03/projeto-permite-incentivos-fiscais-para-data-centers-e-empresas-de-ia-no-brasil/",
+      "titulo": "Projeto permite incentivos fiscais para data centers e empresas de IA no Brasil",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "us-house-permitting-bill-datacenters",
+      "id": "68898b986be56ff3a810",
+      "link": "https://datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
+      "titulo": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+      "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 03/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 04/12 (manhã)",
   "truncated": {}
 }
