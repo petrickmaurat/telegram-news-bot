@@ -1,7 +1,7 @@
 {
-  "cached": 714,
+  "cached": 3,
   "collection": {
-    "entries": 9223,
+    "entries": 9264,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,118 +27,110 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612041026.48036197304@smtp-relay.mailin.fr>",
-    "sent_at": 1796380005.9216702,
-    "status": "enviado"
-  },
-  "generated_at": 1796379952.2611034,
+  "generated_at": 1796639029.007287,
   "google_links_pending": 0,
-  "needs_evaluation": 556,
+  "needs_evaluation": 681,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 704,
-      "insuficiente": 520,
-      "trecho_disponivel": 45,
-      "trecho_limitado": 1
+      "artigo_completo": 385,
+      "insuficiente": 282,
+      "trecho_disponivel": 17
     },
     "selected": {
-      "artigo_completo": 8,
-      "trecho_disponivel": 2,
-      "trecho_limitado_final": 2
+      "artigo_completo": 12
     }
   },
-  "request_sha256": "f958d2b34b1944a399db02dc1803e102ebb3741527b756b8ba3a7a534dc5d31e",
+  "request_sha256": "3ac90dac6ef8fb35d2f4c0d6bbbcf079046967e624661e4eaf0bd0c63af40f05",
   "selected": [
     {
       "assunto": "leilao-baterias",
-      "id": "b3ae4e80db195a15e1e0",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/03/leilao-de-baterias-contrata-69-projetos-e-aportes-de-r-15-bi.ghtml",
-      "titulo": "Leilão de baterias contrata 69 projetos e aportes de R$ 15 bi",
+      "id": "d29214112a87b0c74083",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/04/governo-faz-novo-leilo-de-baterias-para-projetos-sem-exigncia-de-contedo-local.ghtml",
+      "titulo": "Leilão de baterias contrata mais 24 projetos, com investimentos de R$ 5,5 bi",
       "topico": "baterias"
     },
     {
-      "assunto": "custeio-leilao-baterias",
-      "id": "709d067287fd764100ac",
-      "link": "https://eixos.com.br/politica/congresso/o-pl-3-716-e-os-leiloes-de-baterias-muda-quem-paga-nao-o-que-se-contrata/",
-      "titulo": "O PL 3.716 e os leilões de baterias: muda quem paga, não o que se contrata",
+      "assunto": "pl-baterias",
+      "id": "ae2f08a84b1fb39178b9",
+      "link": "https://valor.globo.com/politica/noticia/2026/12/07/pl-das-baterias-pode-custar-r-47-bi-a-consumidores.ghtml",
+      "titulo": "PL das baterias pode custar R$ 47 bi a consumidores",
       "topico": "baterias"
     },
     {
-      "assunto": "preco-baterias-global",
-      "id": "063e9b31b47a07e6e863",
-      "link": "https://energynews.pro/en/lithium-ion-battery-prices-hit-a-record-low-despite-metals-pressure",
-      "titulo": "Lithium-ion battery prices hit a record low despite metals pressure",
+      "assunto": "byd-sodio-ion-ess",
+      "id": "e6b81b2905084fa8e546",
+      "link": "https://automotiveworld.com/news/byd-progresses-sodium-ion-in-growing-ess-play/",
+      "titulo": "BYD progresses sodium-ion in growing ESS play",
       "topico": "baterias"
     },
     {
-      "assunto": "gm-nova-quimica-bateria",
-      "id": "e8b42bbf2c18399570d6",
-      "link": "https://tradingview.com/news/reuters.com,2026:newsml_FWN47D1PK:0-general-motors-cfo-says-co-sees-savings-of-thousands-of-dollars-per-ev-within-two-years-with-new-battery-chemistry-ubs-conference/",
-      "titulo": "General Motors CFO Says Co Sees Savings Of 'Thousands Of Dollars' Per Ev Within Two Years With New Battery Chemistry- UBS Conference",
+      "assunto": "catl-expansao-europa",
+      "id": "554281763f4ddec514b2",
+      "link": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return/",
+      "titulo": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce-mrv-cronograma",
-      "id": "44d6b3efda58e5fb531c",
-      "link": "https://migalhas.com.br/depeso/469596/mercado-regulado-de-carbono-portaria-define-cronograma-de-mensuracao",
-      "titulo": "Mercado regulado de carbono: Portaria define cronograma de mensuração de emissões para setores do SBCE",
+      "assunto": "sbce",
+      "id": "6908b99f9e1099aa27ab",
+      "link": "https://valor.globo.com/financas/noticia/2026/12/04/b3-cvm-e-fazenda-iniciam-estudos-para-estruturar-leiles-e-negociao-de-crditos-de-carbono-no-pas.ghtml",
+      "titulo": "B3, CVM e Fazenda iniciam estudos para estruturar leilões e negociação de créditos de carbono no país",
       "topico": "carbono"
     },
     {
-      "assunto": "sbce-cop31-projecao",
-      "id": "d1a8c3d6cfa2c9273afd",
-      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31",
-      "titulo": "Mercado regulado de carbono do Brasil ganha projeção na COP31 — Ministério da Fazenda",
+      "assunto": "redd-tocantins",
+      "id": "df95cf7dfd45d85e65df",
+      "link": "https://afnoticias.com.br/estado/creditos-de-carbono-aprosoja-repudia-modelo-que-destina-50-das-receitas-ao-governo-do-tocantins",
+      "titulo": "Créditos de carbono: Aprosoja repudia modelo que destina 50% das receitas ao Governo do Tocantins",
       "topico": "carbono"
     },
     {
-      "assunto": "fgv-fazenda-acordo-sbce",
-      "id": "80252fdb8126fd08067d",
-      "link": "https://portal.fgv.br/noticias/fgv-e-ministerio-da-fazenda-firmam-acordo-de-cooperacao-para-apoiar-o-desenvolvimento-do-mercado-regulado-de-carbono",
-      "titulo": "FGV e Ministério da Fazenda firmam acordo para apoiar desenvolvimento do mercado regulado de carbono no Brasil",
+      "assunto": "seguro-mercado-carbono",
+      "id": "9ce6dfb43995fc8eb890",
+      "link": "https://exame.com/insight/akad-e-marsh-lancam-o-primeiro-seguro-de-creditos-de-carbono-desenhado-para-o-brasil/p",
+      "titulo": "Marsh e Akad lançam seguro inédito para dar escala ao mercado de carbono no Brasil",
       "topico": "carbono"
     },
     {
-      "assunto": "imo-taxacao-carbono-maritimo",
-      "id": "80925efb5a2f4831035b",
-      "link": "https://eixos.com.br/internacional/imo-adia-debate-sobre-adocao-de-taxa-de-carbono-para-transporte-maritimo/",
-      "titulo": "IMO adia debate sobre adoção de taxa de carbono para transporte marítimo",
+      "assunto": "eu-ets-reforma",
+      "id": "a47c862e564977980551",
+      "link": "https://ecopolitic.com.ua/en/news/more-allowances-for-industry-fewer-carbon-credits-eu-reaches-preliminary-agreement-on-eu-ets-changes/",
+      "titulo": "More allowances for industry, fewer carbon credits: EU reaches preliminary agreement on EU ETS changes",
       "topico": "carbono"
-    },
-    {
-      "assunto": "aneel-cloudhq-acesso-rede-paulinia",
-      "id": "3805931169094078128e",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/aneel-pede-extincao-de-acao-sobre-acesso-a-rede-de-data-centers-de-r-15-bi/",
-      "titulo": "Aneel pede extinção de ação sobre acesso à rede de data centers de R$ 15 bi",
-      "topico": "data_center"
     },
     {
       "assunto": "redata",
-      "id": "59be31a0ef4def8cb02c",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/relatorio-do-pl-3-716-amplia-ressarcimento-do-curtailment-e-exige-adicionalidade-no-redata/",
-      "titulo": "Relatório do PL 3.716 amplia ressarcimento do curtailment e exige adicionalidade no Redata",
+      "id": "000f51798478b10fb937",
+      "link": "https://agenciainfra.com/blog/relator-do-pl-das-baterias-admite-que-pode-mudar-trecho-sobre-data-centers/",
+      "titulo": "Relator do PL das Baterias admite que pode mudar trecho sobre data centers",
       "topico": "data_center"
     },
     {
-      "assunto": "pl4133-incentivos-datacenters",
-      "id": "b8ac4a7b12a7c725a0d4",
-      "link": "https://sitepd.org.br/2026/12/03/projeto-permite-incentivos-fiscais-para-data-centers-e-empresas-de-ia-no-brasil/",
-      "titulo": "Projeto permite incentivos fiscais para data centers e empresas de IA no Brasil",
+      "assunto": "nextstream-tambore-transmissao",
+      "id": "da13ed2025467a79dc1a",
+      "link": "https://eixos.com.br/energia-eletrica/nextstream-tera-54-mw-para-segundo-data-center-em-tambore/",
+      "titulo": "NextStream terá 54 MW para segundo data center em Tamboré",
       "topico": "data_center"
     },
     {
-      "assunto": "us-house-permitting-bill-datacenters",
-      "id": "68898b986be56ff3a810",
-      "link": "https://datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
-      "titulo": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+      "assunto": "campinas-licenciamento-dc",
+      "id": "ae2a186b793d4113db0c",
+      "link": "https://correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/341063-prefeitura-muda-regra-de-tramitacao-rapida-e-facilita-entrada-de-data-centers-um-dia-apos-reuniao-com-setor.html",
+      "titulo": "Prefeitura muda regra de tramitação rápida e facilita entrada de data centers um dia após reunião com setor",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "texas-puc-gas-plant-meta-dc",
+      "id": "e4fb079f951d60e609ac",
+      "link": "https://utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+      "titulo": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 04/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 07/12 (manhã)",
   "truncated": {}
 }
