@@ -1,7 +1,7 @@
 {
-  "cached": 3,
+  "cached": 222,
   "collection": {
-    "entries": 9264,
+    "entries": 9564,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,115 +27,111 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612071024.32903407831@smtp-relay.mailin.fr>",
-    "sent_at": 1796639076.6585557,
-    "status": "enviado"
-  },
-  "generated_at": 1796639029.007287,
+  "generated_at": 1796729071.2902713,
   "google_links_pending": 0,
-  "needs_evaluation": 681,
+  "needs_evaluation": 597,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 385,
-      "insuficiente": 282,
-      "trecho_disponivel": 17
+      "artigo_completo": 441,
+      "insuficiente": 345,
+      "trecho_disponivel": 33
     },
     "selected": {
-      "artigo_completo": 12
+      "artigo_completo": 9,
+      "trecho_limitado_final": 3
     }
   },
-  "request_sha256": "3ac90dac6ef8fb35d2f4c0d6bbbcf079046967e624661e4eaf0bd0c63af40f05",
+  "request_sha256": "56349ae1a572d28125c03161658d4c107f41f9a1a28737a2532e49918095b0b9",
   "selected": [
     {
       "assunto": "leilao-baterias",
-      "id": "d29214112a87b0c74083",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/04/governo-faz-novo-leilo-de-baterias-para-projetos-sem-exigncia-de-contedo-local.ghtml",
-      "titulo": "Leilão de baterias contrata mais 24 projetos, com investimentos de R$ 5,5 bi",
+      "id": "07e1d7fc302f012bc958",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/07/sistemas-de-baterias-atraem-r-204-bi-em-investimentos.ghtml",
+      "titulo": "Sistemas de baterias atraem R$ 20,4 bi em investimentos",
       "topico": "baterias"
     },
     {
-      "assunto": "pl-baterias",
-      "id": "ae2f08a84b1fb39178b9",
-      "link": "https://valor.globo.com/politica/noticia/2026/12/07/pl-das-baterias-pode-custar-r-47-bi-a-consumidores.ghtml",
-      "titulo": "PL das baterias pode custar R$ 47 bi a consumidores",
+      "assunto": "epe-limites-baterias",
+      "id": "244f2580c204f9836986",
+      "link": "https://megawhat.uol.com.br/planejamento/epe-estuda-limites-para-uso-de-baterias-e-resposta-da-demanda/",
+      "titulo": "EPE estuda limites para uso de baterias e resposta da demanda",
       "topico": "baterias"
     },
     {
-      "assunto": "byd-sodio-ion-ess",
-      "id": "e6b81b2905084fa8e546",
-      "link": "https://automotiveworld.com/news/byd-progresses-sodium-ion-in-growing-ess-play/",
-      "titulo": "BYD progresses sodium-ion in growing ESS play",
+      "assunto": "preco-materiais-bateria-ess",
+      "id": "036ca894c025a53fca36",
+      "link": "https://argusmedia.com/de/news-and-insights/video-insights/ess-demand-battery-material-prices-impact",
+      "titulo": "Will Rising Battery Material Prices Impact ESS Demand?",
       "topico": "baterias"
     },
     {
-      "assunto": "catl-expansao-europa",
-      "id": "554281763f4ddec514b2",
-      "link": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return/",
-      "titulo": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
+      "assunto": "samsung-sdi-lfp-tecnologia",
+      "id": "2cc2b71686bce935bc0f",
+      "link": "https://carboncredits.com/samsung-sdi-us-lfp-battery-shipments-energy-storage-growth/",
+      "titulo": "Samsung SDI Starts U.S. LFP Battery Shipments as Energy Storage Market Surges",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce",
-      "id": "6908b99f9e1099aa27ab",
-      "link": "https://valor.globo.com/financas/noticia/2026/12/04/b3-cvm-e-fazenda-iniciam-estudos-para-estruturar-leiles-e-negociao-de-crditos-de-carbono-no-pas.ghtml",
-      "titulo": "B3, CVM e Fazenda iniciam estudos para estruturar leilões e negociação de créditos de carbono no país",
+      "assunto": "sbce-consultas-publicas-mrv",
+      "id": "d719f7b41b45c721e01e",
+      "link": "https://eixos.com.br/politica/meio-ambiente/governo-abre-duas-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono/",
+      "titulo": "Governo abre duas consultas públicas sobre regras do mercado regulado de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "redd-tocantins",
-      "id": "df95cf7dfd45d85e65df",
-      "link": "https://afnoticias.com.br/estado/creditos-de-carbono-aprosoja-repudia-modelo-que-destina-50-das-receitas-ao-governo-do-tocantins",
-      "titulo": "Créditos de carbono: Aprosoja repudia modelo que destina 50% das receitas ao Governo do Tocantins",
+      "assunto": "cemig-mercado-voluntario-carbono",
+      "id": "4229f186775132ecbe36",
+      "link": "https://valor.globo.com/google/amp/empresas/noticia/2026/12/07/cemig-entra-no-mercado-voluntario-de-carbono-com-oferta-de-870-mil-creditos.ghtml",
+      "titulo": "Cemig entra no mercado voluntário de carbono com oferta de 870 mil créditos",
       "topico": "carbono"
     },
     {
-      "assunto": "seguro-mercado-carbono",
-      "id": "9ce6dfb43995fc8eb890",
-      "link": "https://exame.com/insight/akad-e-marsh-lancam-o-primeiro-seguro-de-creditos-de-carbono-desenhado-para-o-brasil/p",
-      "titulo": "Marsh e Akad lançam seguro inédito para dar escala ao mercado de carbono no Brasil",
+      "assunto": "sbce-mrv-2027-debate",
+      "id": "35ab50e673779164518c",
+      "link": "https://valor.globo.com/opiniao/coluna/o-mercado-de-carbono-de-volta-ao-debate.ghtml",
+      "titulo": "O mercado de carbono de volta ao debate",
       "topico": "carbono"
     },
     {
-      "assunto": "eu-ets-reforma",
-      "id": "a47c862e564977980551",
-      "link": "https://ecopolitic.com.ua/en/news/more-allowances-for-industry-fewer-carbon-credits-eu-reaches-preliminary-agreement-on-eu-ets-changes/",
-      "titulo": "More allowances for industry, fewer carbon credits: EU reaches preliminary agreement on EU ETS changes",
+      "assunto": "eu-deal-cars-carbon-talks",
+      "id": "c9592166112376551f0b",
+      "link": "https://ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
+      "titulo": "EU capitals in ‘messy’ talks to clinch deal on cars and carbon",
       "topico": "carbono"
     },
     {
-      "assunto": "redata",
-      "id": "000f51798478b10fb937",
-      "link": "https://agenciainfra.com/blog/relator-do-pl-das-baterias-admite-que-pode-mudar-trecho-sobre-data-centers/",
-      "titulo": "Relator do PL das Baterias admite que pode mudar trecho sobre data centers",
+      "assunto": "redata-janela-oportunidades",
+      "id": "437f51e8601757e36a4e",
+      "link": "https://valor.globo.com/brasil/noticia/2026/12/07/janela-de-oportunidades-para-atrair-data-centers-esta-maior-em-2026-aponta-pesquisa-do-gri-institute.ghtml",
+      "titulo": "Janela de oportunidades para atrair data centers está maior em 2026, aponta pesquisa do GRI Institute",
       "topico": "data_center"
     },
     {
-      "assunto": "nextstream-tambore-transmissao",
-      "id": "da13ed2025467a79dc1a",
-      "link": "https://eixos.com.br/energia-eletrica/nextstream-tera-54-mw-para-segundo-data-center-em-tambore/",
-      "titulo": "NextStream terá 54 MW para segundo data center em Tamboré",
+      "assunto": "epe-conexao-10gw-sp",
+      "id": "4ce30377ab7d252ac8ea",
+      "link": "https://agenciainfra.com/blog/epe-finaliza-estudo-para-permitir-conexao-de-10-gw-de-data-centers-em-sp/",
+      "titulo": "EPE finaliza estudos para permitir conexão de 10 GW de data centers em SP",
       "topico": "data_center"
     },
     {
-      "assunto": "campinas-licenciamento-dc",
-      "id": "ae2a186b793d4113db0c",
-      "link": "https://correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/341063-prefeitura-muda-regra-de-tramitacao-rapida-e-facilita-entrada-de-data-centers-um-dia-apos-reuniao-com-setor.html",
-      "titulo": "Prefeitura muda regra de tramitação rápida e facilita entrada de data centers um dia após reunião com setor",
+      "assunto": "axia-vende-datacenter-ascenty",
+      "id": "7cc88acbeadbdddeaf09",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/07/axia-energia-vende-projeto-de-data-center-em-operacao-por-ate-r-504-milhoes.ghtml",
+      "titulo": "Axia Energia vende projeto de data center em operação por até R$ 504 milhões",
       "topico": "data_center"
     },
     {
-      "assunto": "texas-puc-gas-plant-meta-dc",
-      "id": "e4fb079f951d60e609ac",
-      "link": "https://utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
-      "titulo": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
+      "assunto": "japao-meta-datacenters-2035",
+      "id": "fe94014c5fe22bf7a2dd",
+      "link": "https://reuters.com/technology/japan-targets-20-gw-new-ai-data-centre-capacity-by-2035-under-growth-plan-2026-12-08/",
+      "titulo": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 07/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 08/12 (manhã)",
   "truncated": {}
 }
