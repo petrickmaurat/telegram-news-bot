@@ -1,7 +1,7 @@
 {
-  "cached": 222,
+  "cached": 556,
   "collection": {
-    "entries": 9564,
+    "entries": 9933,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,20 +27,15 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612081125.44980237684@smtp-relay.mailin.fr>",
-    "sent_at": 1796729123.0483992,
-    "status": "enviado"
-  },
-  "generated_at": 1796729071.2902713,
+  "generated_at": 1796811996.5779223,
   "google_links_pending": 0,
-  "needs_evaluation": 597,
+  "needs_evaluation": 436,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 441,
-      "insuficiente": 345,
+      "artigo_completo": 590,
+      "insuficiente": 369,
       "trecho_disponivel": 33
     },
     "selected": {
@@ -48,95 +43,95 @@
       "trecho_limitado_final": 3
     }
   },
-  "request_sha256": "56349ae1a572d28125c03161658d4c107f41f9a1a28737a2532e49918095b0b9",
+  "request_sha256": "dd08b49bd54870cc97bf43436ac5c5eb23f8af441ec93ee855fd33609035b8b0",
   "selected": [
     {
-      "assunto": "leilao-baterias",
-      "id": "07e1d7fc302f012bc958",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/07/sistemas-de-baterias-atraem-r-204-bi-em-investimentos.ghtml",
-      "titulo": "Sistemas de baterias atraem R$ 20,4 bi em investimentos",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "epe-limites-baterias",
-      "id": "244f2580c204f9836986",
-      "link": "https://megawhat.uol.com.br/planejamento/epe-estuda-limites-para-uso-de-baterias-e-resposta-da-demanda/",
-      "titulo": "EPE estuda limites para uso de baterias e resposta da demanda",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "preco-materiais-bateria-ess",
-      "id": "036ca894c025a53fca36",
-      "link": "https://argusmedia.com/de/news-and-insights/video-insights/ess-demand-battery-material-prices-impact",
-      "titulo": "Will Rising Battery Material Prices Impact ESS Demand?",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "samsung-sdi-lfp-tecnologia",
-      "id": "2cc2b71686bce935bc0f",
-      "link": "https://carboncredits.com/samsung-sdi-us-lfp-battery-shipments-energy-storage-growth/",
-      "titulo": "Samsung SDI Starts U.S. LFP Battery Shipments as Energy Storage Market Surges",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "sbce-consultas-publicas-mrv",
-      "id": "d719f7b41b45c721e01e",
-      "link": "https://eixos.com.br/politica/meio-ambiente/governo-abre-duas-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono/",
-      "titulo": "Governo abre duas consultas públicas sobre regras do mercado regulado de carbono",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "cemig-mercado-voluntario-carbono",
-      "id": "4229f186775132ecbe36",
-      "link": "https://valor.globo.com/google/amp/empresas/noticia/2026/12/07/cemig-entra-no-mercado-voluntario-de-carbono-com-oferta-de-870-mil-creditos.ghtml",
-      "titulo": "Cemig entra no mercado voluntário de carbono com oferta de 870 mil créditos",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "sbce-mrv-2027-debate",
-      "id": "35ab50e673779164518c",
-      "link": "https://valor.globo.com/opiniao/coluna/o-mercado-de-carbono-de-volta-ao-debate.ghtml",
-      "titulo": "O mercado de carbono de volta ao debate",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "eu-deal-cars-carbon-talks",
-      "id": "c9592166112376551f0b",
-      "link": "https://ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
-      "titulo": "EU capitals in ‘messy’ talks to clinch deal on cars and carbon",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "redata-janela-oportunidades",
-      "id": "437f51e8601757e36a4e",
-      "link": "https://valor.globo.com/brasil/noticia/2026/12/07/janela-de-oportunidades-para-atrair-data-centers-esta-maior-em-2026-aponta-pesquisa-do-gri-institute.ghtml",
-      "titulo": "Janela de oportunidades para atrair data centers está maior em 2026, aponta pesquisa do GRI Institute",
+      "assunto": "qair-autoproducao-datacenters",
+      "id": "af681e3ffe3fbbe383ef",
+      "link": "https://megawhat.uol.com.br/videos/qair-aposta-em-autoproducao-e-data-centers-em-estrategia-de-expansao-no-brasil/",
+      "titulo": "Qair aposta em autoprodução e data centers em estratégia de expansão no Brasil",
       "topico": "data_center"
     },
     {
-      "assunto": "epe-conexao-10gw-sp",
-      "id": "4ce30377ab7d252ac8ea",
-      "link": "https://agenciainfra.com/blog/epe-finaliza-estudo-para-permitir-conexao-de-10-gw-de-data-centers-em-sp/",
-      "titulo": "EPE finaliza estudos para permitir conexão de 10 GW de data centers em SP",
+      "assunto": "redata-regulamentacao",
+      "id": "99491d3515331f5869d1",
+      "link": "https://telesintese.com.br/sem-regulamentar-redata-brasil-perdera-bilhoes-alerta-scala/",
+      "titulo": "Sem regulamentar ReData, Brasil perderá bilhões, diz Scala",
       "topico": "data_center"
     },
     {
-      "assunto": "axia-vende-datacenter-ascenty",
-      "id": "7cc88acbeadbdddeaf09",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/07/axia-energia-vende-projeto-de-data-center-em-operacao-por-ate-r-504-milhoes.ghtml",
-      "titulo": "Axia Energia vende projeto de data center em operação por até R$ 504 milhões",
+      "assunto": "mcom-politica-nacional-datacenters",
+      "id": "6e0acd40c77954d54ba2",
+      "link": "https://mobiletime.com.br/noticias/08/12/2026/mcom-data-centers/",
+      "titulo": "MCom mira Política Nacional de Data Centers a partir de 2027",
       "topico": "data_center"
     },
     {
-      "assunto": "japao-meta-datacenters-2035",
-      "id": "fe94014c5fe22bf7a2dd",
-      "link": "https://reuters.com/technology/japan-targets-20-gw-new-ai-data-centre-capacity-by-2035-under-growth-plan-2026-12-08/",
-      "titulo": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan",
+      "assunto": "wa-fim-isencao-fiscal-datacenter",
+      "id": "30b4697b5f6bb81ff9b2",
+      "link": "https://senatedemocrats.wa.gov/hansen/2026/12/08/hansen-files-bill-to-end-washingtons-data-center-tax-breaks/",
+      "titulo": "Hansen files bill to end Washington’s data center tax breaks - Sen. Drew Hansen",
       "topico": "data_center"
+    },
+    {
+      "assunto": "leilao-baterias-erro-lance",
+      "id": "4d798edf6d06a29c20d9",
+      "link": "https://agenciainfra.com/blog/erro-de-digitacao-levou-a-lance-de-r-1-no-leilao-de-baterias-dizem-fontes/",
+      "titulo": "Erro de digitação levou a lance de R$ 1 no leilão de baterias, dizem fontes",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "leilao-baterias-financiamento-vencedor",
+      "id": "7ba33b1907be5a5b6598",
+      "link": "https://bnamericas.com/pt/entrevistas/maior-vencedora-do-leilao-de-bess-avalia-bnb-e-fundo-internacional-para-financiar-projetos-de-r2bi",
+      "titulo": "Maior vencedora do leilão de BESS avalia BNB e fundo internacional para financiar projetos de R$2bi",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "china-pressao-custo-bess-europa",
+      "id": "4e0e1115ee5e0cefe31e",
+      "link": "https://energiaestrategica.com/energiaestrategica/en/notes/la-presion-china-redefine-el-negocio-bess-espanol-cual-es-el-giro-estrategico-de-players-locales-y-que-oportunidades-se-abren-hacia-2027",
+      "titulo": "Chinese pressure is redefining the Spanish BESS business: What is the strategic shift of local players and what opportunities are opening up towards 2027?",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "panasonic-eve-disputa-patente",
+      "id": "72f7128de2ee68311213",
+      "link": "https://autotechinsight.spglobal.com/news/5291733/panasonic-energy-sues-eve-energy-in-us-over-ev-battery-patents",
+      "titulo": "Panasonic Energy sues EVE Energy in US over EV battery patents",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "sbce-mecanismo-antifraude",
+      "id": "a4f1e675b5bc1e4f9172",
+      "link": "https://jota.info/executivo/fazenda-propoe-mecanismos-contra-fraudes-no-sistema-brasileiro-de-comercio-de-emissoes",
+      "titulo": "Fazenda propõe mecanismos contra fraudes no Sistema Brasileiro de Comércio de Emissões",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "mt-estatal-credito-carbono-pivetta",
+      "id": "bf7735834e5c09380c81",
+      "link": "https://jbnews.com.br/almt-pauta-estatal-de-pivetta-para-vender-creditos-de-carbono-com-capital-de-r-2-milhoes/",
+      "titulo": "ALMT pauta estatal de Pivetta para vender créditos de carbono com capital de R$ 2 milhões",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "el-nino-risco-projetos-carbono",
+      "id": "8c474439cd4299f02df9",
+      "link": "https://valor.globo.com/publicacoes/especiais/negocios-sustentaveis/noticia/2026/12/07/el-nino-testa-resiliencia-de-projetos-de-carbono.ghtml",
+      "titulo": "El Niño testa resiliência de projetos de carbono",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "eu-ets-aviacao-remocao",
+      "id": "e850bf849f1024a04535",
+      "link": "https://reuters.com/sustainability/cop/eu-draft-compromise-carbon-market-review-drops-aviation-extension-2026-12-08/",
+      "titulo": "EU draft compromise for carbon market review drops aviation extension",
+      "topico": "carbono"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 08/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 09/12 (manhã)",
   "truncated": {}
 }
