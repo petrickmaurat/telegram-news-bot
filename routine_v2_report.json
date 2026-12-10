@@ -1,7 +1,7 @@
 {
-  "cached": 556,
+  "cached": 684,
   "collection": {
-    "entries": 9933,
+    "entries": 10417,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,116 +27,111 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612091027.42755674275@smtp-relay.mailin.fr>",
-    "sent_at": 1796812048.9460163,
-    "status": "enviado"
-  },
-  "generated_at": 1796811996.5779223,
+  "generated_at": 1796902114.9932837,
   "google_links_pending": 0,
-  "needs_evaluation": 436,
+  "needs_evaluation": 531,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 590,
-      "insuficiente": 369,
-      "trecho_disponivel": 33
+      "artigo_completo": 706,
+      "insuficiente": 473,
+      "trecho_disponivel": 36
     },
     "selected": {
-      "artigo_completo": 9,
-      "trecho_limitado_final": 3
+      "artigo_completo": 11,
+      "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "dd08b49bd54870cc97bf43436ac5c5eb23f8af441ec93ee855fd33609035b8b0",
+  "request_sha256": "1410893bc335185bf30c845d957cbe541bdf74d385638bea9a828960c0192ca2",
   "selected": [
     {
-      "assunto": "qair-autoproducao-datacenters",
-      "id": "af681e3ffe3fbbe383ef",
-      "link": "https://megawhat.uol.com.br/videos/qair-aposta-em-autoproducao-e-data-centers-em-estrategia-de-expansao-no-brasil/",
-      "titulo": "Qair aposta em autoprodução e data centers em estratégia de expansão no Brasil",
+      "assunto": "ons-demanda-datacenters-hidrogenio",
+      "id": "679c98edad377656313f",
+      "link": "https://eixos.com.br/energia-eletrica/demanda-de-energia-por-data-centers-e-hidrogenio-tera-salto-em-2029-e-puxa-alta-de-45-na-carga-ate-2031/",
+      "titulo": "Demanda de energia por data centers e hidrogênio terá salto em 2029 e puxa alta de 4,5% na carga até 2031",
       "topico": "data_center"
     },
     {
-      "assunto": "redata-regulamentacao",
-      "id": "99491d3515331f5869d1",
-      "link": "https://telesintese.com.br/sem-regulamentar-redata-brasil-perdera-bilhoes-alerta-scala/",
-      "titulo": "Sem regulamentar ReData, Brasil perderá bilhões, diz Scala",
+      "assunto": "cetic-censo-535-data-centers",
+      "id": "8913317ae6f5e398c8da",
+      "link": "https://valor.globo.com/inovacao/noticia/2026/12/09/brasil-tem-535-data-centers-em-operacao-distribuidos-por-128-municipios.ghtml",
+      "titulo": "Brasil tem 535 data centers em operação, distribuídos por 128 municípios",
       "topico": "data_center"
     },
     {
-      "assunto": "mcom-politica-nacional-datacenters",
-      "id": "6e0acd40c77954d54ba2",
-      "link": "https://mobiletime.com.br/noticias/08/12/2026/mcom-data-centers/",
-      "titulo": "MCom mira Política Nacional de Data Centers a partir de 2027",
+      "assunto": "mdic-politica-datacenters-pos-redata",
+      "id": "16a17ca7b2ad88f23326",
+      "link": "https://telesintese.com.br/mdic-prepara-politica-de-data-centers-alem-do-redata/",
+      "titulo": "MDIC prepara política de data centers além do Redata",
       "topico": "data_center"
     },
     {
-      "assunto": "wa-fim-isencao-fiscal-datacenter",
-      "id": "30b4697b5f6bb81ff9b2",
-      "link": "https://senatedemocrats.wa.gov/hansen/2026/12/08/hansen-files-bill-to-end-washingtons-data-center-tax-breaks/",
-      "titulo": "Hansen files bill to end Washington’s data center tax breaks - Sen. Drew Hansen",
+      "assunto": "hawley-moratorio-data-center",
+      "id": "0280281053110ac0b2c2",
+      "link": "https://hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "titulo": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
       "topico": "data_center"
     },
     {
-      "assunto": "leilao-baterias-erro-lance",
-      "id": "4d798edf6d06a29c20d9",
-      "link": "https://agenciainfra.com/blog/erro-de-digitacao-levou-a-lance-de-r-1-no-leilao-de-baterias-dizem-fontes/",
-      "titulo": "Erro de digitação levou a lance de R$ 1 no leilão de baterias, dizem fontes",
+      "assunto": "fitch-custo-baterias-curtailment",
+      "id": "04da5c87a4b80f7a0ace",
+      "link": "https://megawhat.uol.com.br/armazenamento/custo-das-baterias-pode-limitar-ganhos-das-geradoras-com-reducao-do-curtailment-diz-fitch/",
+      "titulo": "Custo das baterias pode limitar ganhos das geradoras com redução do curtailment, diz Fitch",
       "topico": "baterias"
     },
     {
-      "assunto": "leilao-baterias-financiamento-vencedor",
-      "id": "7ba33b1907be5a5b6598",
-      "link": "https://bnamericas.com/pt/entrevistas/maior-vencedora-do-leilao-de-bess-avalia-bnb-e-fundo-internacional-para-financiar-projetos-de-r2bi",
-      "titulo": "Maior vencedora do leilão de BESS avalia BNB e fundo internacional para financiar projetos de R$2bi",
+      "assunto": "abraget-bndes-vantagem-baterias",
+      "id": "ced6e127fbce27c48b22",
+      "link": "https://agenciainfra.com/blog/subsidio-do-bndes-deu-vantagem-de-27-a-baterias-diz-associacao/",
+      "titulo": "Subsídio do BNDES deu vantagem de 27% a baterias, diz associação",
       "topico": "baterias"
     },
     {
-      "assunto": "china-pressao-custo-bess-europa",
-      "id": "4e0e1115ee5e0cefe31e",
-      "link": "https://energiaestrategica.com/energiaestrategica/en/notes/la-presion-china-redefine-el-negocio-bess-espanol-cual-es-el-giro-estrategico-de-players-locales-y-que-oportunidades-se-abren-hacia-2027",
-      "titulo": "Chinese pressure is redefining the Spanish BESS business: What is the strategic shift of local players and what opportunities are opening up towards 2027?",
+      "assunto": "china-bess-preco-gotion",
+      "id": "3905636a1033c187cb5d",
+      "link": "https://energiaestrategica.com/en/notes/el-bess-toca-usd-87-kwh-en-china-y-gotion-cambia-la-discusion-del-precio-al-rendimiento",
+      "titulo": "BESS reaches USD 87/kWh in China and Gotion shifts the discussion from price to performance",
       "topico": "baterias"
     },
     {
-      "assunto": "panasonic-eve-disputa-patente",
-      "id": "72f7128de2ee68311213",
-      "link": "https://autotechinsight.spglobal.com/news/5291733/panasonic-energy-sues-eve-energy-in-us-over-ev-battery-patents",
-      "titulo": "Panasonic Energy sues EVE Energy in US over EV battery patents",
+      "assunto": "solid-state-battery-breakthrough",
+      "id": "40a9c8b60c990fdbece4",
+      "link": "https://interestingengineering.com/energy/solid-state-battery-zero-pressure-clamps-robots-aircraft",
+      "titulo": "Solid-state battery achieves 90% capacity after 300 fast-charge cycles",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce-mecanismo-antifraude",
-      "id": "a4f1e675b5bc1e4f9172",
-      "link": "https://jota.info/executivo/fazenda-propoe-mecanismos-contra-fraudes-no-sistema-brasileiro-de-comercio-de-emissoes",
-      "titulo": "Fazenda propõe mecanismos contra fraudes no Sistema Brasileiro de Comércio de Emissões",
+      "assunto": "federalismo-carbono-estados",
+      "id": "90175e345026aacf3f8b",
+      "link": "https://exame.com/esferabrasil/estudo-mapeia-normas-e-desafios-do-mercado-de-carbono-nos-26-estados-e-no-df/",
+      "titulo": "Estudo mapeia normas e desafios do mercado de carbono nos 26 estados e no DF",
       "topico": "carbono"
     },
     {
-      "assunto": "mt-estatal-credito-carbono-pivetta",
-      "id": "bf7735834e5c09380c81",
-      "link": "https://jbnews.com.br/almt-pauta-estatal-de-pivetta-para-vender-creditos-de-carbono-com-capital-de-r-2-milhoes/",
-      "titulo": "ALMT pauta estatal de Pivetta para vender créditos de carbono com capital de R$ 2 milhões",
+      "assunto": "credito-carbono-recuperacao-judicial",
+      "id": "195e19a1370f505400ee",
+      "link": "https://conjur.com.br/2026-dez-09/credito-de-carbono-a-nova-soja-da-recuperacao-judicial/",
+      "titulo": "Crédito de carbono, a nova soja da recuperação judicial",
       "topico": "carbono"
     },
     {
-      "assunto": "el-nino-risco-projetos-carbono",
-      "id": "8c474439cd4299f02df9",
-      "link": "https://valor.globo.com/publicacoes/especiais/negocios-sustentaveis/noticia/2026/12/07/el-nino-testa-resiliencia-de-projetos-de-carbono.ghtml",
-      "titulo": "El Niño testa resiliência de projetos de carbono",
+      "assunto": "maringa-politica-municipal-carbono",
+      "id": "19e995a75d8de7ac678a",
+      "link": "https://gmconline.com.br/noticias/politica/maringa-institui-politica-municipal-para-o-mercado-regulado-de-creditos-de-carbono/",
+      "titulo": "Maringá institui política municipal para o mercado regulado de créditos de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "eu-ets-aviacao-remocao",
-      "id": "e850bf849f1024a04535",
-      "link": "https://reuters.com/sustainability/cop/eu-draft-compromise-carbon-market-review-drops-aviation-extension-2026-12-08/",
-      "titulo": "EU draft compromise for carbon market review drops aviation extension",
+      "assunto": "eu-ets-reforma",
+      "id": "a3833df410973dacd71d",
+      "link": "https://euobserver.com/254296/meps-agree-on-tougher-eu-emissions-trading-rules-despite-rightwing-split/",
+      "titulo": "MEPs agree on tougher EU emissions trading rules, despite rightwing split",
       "topico": "carbono"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 09/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 10/12 (manhã)",
   "truncated": {}
 }
