@@ -1,7 +1,7 @@
 {
-  "cached": 684,
+  "cached": 696,
   "collection": {
-    "entries": 10417,
+    "entries": 10371,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,116 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612101129.50358432452@smtp-relay.mailin.fr>",
-    "sent_at": 1796902161.8385715,
-    "status": "enviado"
-  },
-  "generated_at": 1796902114.9932837,
+  "generated_at": 1796984861.7277904,
   "google_links_pending": 0,
-  "needs_evaluation": 531,
+  "needs_evaluation": 446,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 706,
-      "insuficiente": 473,
-      "trecho_disponivel": 36
+      "artigo_completo": 624,
+      "insuficiente": 479,
+      "trecho_disponivel": 39
     },
     "selected": {
-      "artigo_completo": 11,
+      "artigo_completo": 10,
+      "artigo_lido_pelo_modelo": 1,
       "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "1410893bc335185bf30c845d957cbe541bdf74d385638bea9a828960c0192ca2",
+  "request_sha256": "089283d8557590f06c70c9e8e916d2b3312e91da30c73e5e5c161a568739a996",
   "selected": [
     {
-      "assunto": "ons-demanda-datacenters-hidrogenio",
-      "id": "679c98edad377656313f",
-      "link": "https://eixos.com.br/energia-eletrica/demanda-de-energia-por-data-centers-e-hidrogenio-tera-salto-em-2029-e-puxa-alta-de-45-na-carga-ate-2031/",
-      "titulo": "Demanda de energia por data centers e hidrogênio terá salto em 2029 e puxa alta de 4,5% na carga até 2031",
+      "assunto": "rn-lei-politica-industrial-datacenters",
+      "id": "1543861b6328eb8145d4",
+      "link": "https://agorarn.com.br/economia/data-centers-politica-industrial-rn-lei/",
+      "titulo": "Data centers entram na nova Política Industrial do RN",
       "topico": "data_center"
     },
     {
-      "assunto": "cetic-censo-535-data-centers",
-      "id": "8913317ae6f5e398c8da",
-      "link": "https://valor.globo.com/inovacao/noticia/2026/12/09/brasil-tem-535-data-centers-em-operacao-distribuidos-por-128-municipios.ghtml",
-      "titulo": "Brasil tem 535 data centers em operação, distribuídos por 128 municípios",
+      "assunto": "jll-projecao-mercado-dc-brasil",
+      "id": "4854d364326713e76fc3",
+      "link": "https://valor.globo.com/empresas/coluna/data-center-pode-por-brasil-na-economia-digital.ghtml",
+      "titulo": "Data center pode pôr Brasil na economia digital",
       "topico": "data_center"
     },
     {
-      "assunto": "mdic-politica-datacenters-pos-redata",
-      "id": "16a17ca7b2ad88f23326",
-      "link": "https://telesintese.com.br/mdic-prepara-politica-de-data-centers-alem-do-redata/",
-      "titulo": "MDIC prepara política de data centers além do Redata",
+      "assunto": "consumo-energia-dc-2030",
+      "id": "4585bc088e68192f9771",
+      "link": "https://convergenciadigital.com.br/mercado/data-centers-devem-chegar-a-4-do-consumo-nacional-de-energia-eletrica-em-2030/",
+      "titulo": "Data centers devem chegar a 4% do consumo nacional de energia elétrica em 2030",
       "topico": "data_center"
     },
     {
-      "assunto": "hawley-moratorio-data-center",
-      "id": "0280281053110ac0b2c2",
-      "link": "https://hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
-      "titulo": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
+      "assunto": "baaja-custos-energia-dc",
+      "id": "a3b5ae515601e7f7de03",
+      "link": "https://datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
+      "titulo": "Trump Signs BAAJA, Putting New Power Costs on Data Centers",
       "topico": "data_center"
     },
     {
-      "assunto": "fitch-custo-baterias-curtailment",
-      "id": "04da5c87a4b80f7a0ace",
-      "link": "https://megawhat.uol.com.br/armazenamento/custo-das-baterias-pode-limitar-ganhos-das-geradoras-com-reducao-do-curtailment-diz-fitch/",
-      "titulo": "Custo das baterias pode limitar ganhos das geradoras com redução do curtailment, diz Fitch",
+      "assunto": "bndes-subsidio-baterias-leilao",
+      "id": "687e24b9ea2a2b390a53",
+      "link": "https://agenciainfra.com/blog/termicas-questionam-baterias-e-atribuem-ao-bndes-precos-baixos-em-leilao/",
+      "titulo": "Térmicas questionam baterias e atribuem ao BNDES preços baixos em leilão",
       "topico": "baterias"
     },
     {
-      "assunto": "abraget-bndes-vantagem-baterias",
-      "id": "ced6e127fbce27c48b22",
-      "link": "https://agenciainfra.com/blog/subsidio-do-bndes-deu-vantagem-de-27-a-baterias-diz-associacao/",
-      "titulo": "Subsídio do BNDES deu vantagem de 27% a baterias, diz associação",
+      "assunto": "aneel-leilao-transmissao-bess",
+      "id": "79350b5ba6e69213c5fe",
+      "link": "https://agenciainfra.com/blog/aneel-aprova-edital-de-leilao-de-transmissao-de-r-99-bi-com-baterias/",
+      "titulo": "ANEEL aprova edital de leilão de transmissão de R$ 9,9 bi com baterias",
       "topico": "baterias"
     },
     {
-      "assunto": "china-bess-preco-gotion",
-      "id": "3905636a1033c187cb5d",
-      "link": "https://energiaestrategica.com/en/notes/el-bess-toca-usd-87-kwh-en-china-y-gotion-cambia-la-discusion-del-precio-al-rendimiento",
-      "titulo": "BESS reaches USD 87/kWh in China and Gotion shifts the discussion from price to performance",
+      "assunto": "bnef-custo-armazenamento-2026",
+      "id": "a12d02dde4832a3dfb32",
+      "link": "https://about.bnef.com/insights/commodities/energy-storage-costs-2026/",
+      "titulo": "Energy Storage System Cost Survey 2026",
       "topico": "baterias"
     },
     {
-      "assunto": "solid-state-battery-breakthrough",
-      "id": "40a9c8b60c990fdbece4",
-      "link": "https://interestingengineering.com/energy/solid-state-battery-zero-pressure-clamps-robots-aircraft",
-      "titulo": "Solid-state battery achieves 90% capacity after 300 fast-charge cycles",
+      "assunto": "catl-sodio-ion-producao",
+      "id": "68af2f187cd4e4d97f30",
+      "link": "https://wisevoter.com/world/2026/12/10/catl-sodium-ion-energy-storage-production",
+      "titulo": "CATL Begins Sodium-Ion Energy Storage Batch Production With First Units Shipped to Hebei",
       "topico": "baterias"
     },
     {
-      "assunto": "federalismo-carbono-estados",
-      "id": "90175e345026aacf3f8b",
-      "link": "https://exame.com/esferabrasil/estudo-mapeia-normas-e-desafios-do-mercado-de-carbono-nos-26-estados-e-no-df/",
-      "titulo": "Estudo mapeia normas e desafios do mercado de carbono nos 26 estados e no DF",
+      "assunto": "sbce-consultas-decretos-regulamentadores",
+      "id": "61a8085faa47f7f870cd",
+      "link": "https://mattosfilho.com.br/unico/mercado-carbono-consultas-publicas-sbce/",
+      "titulo": "Mercado de carbono: abertas novas consultas públicas sobre decretos regulamentadores do SBCE",
       "topico": "carbono"
     },
     {
-      "assunto": "credito-carbono-recuperacao-judicial",
-      "id": "195e19a1370f505400ee",
-      "link": "https://conjur.com.br/2026-dez-09/credito-de-carbono-a-nova-soja-da-recuperacao-judicial/",
-      "titulo": "Crédito de carbono, a nova soja da recuperação judicial",
+      "assunto": "carbon2nature-mata-atlantica",
+      "id": "79fdff2d61df61a5552f",
+      "link": "https://capitalreset.uol.com.br/carbono/creditos-de-carbono/carbon2nature-planeja-projeto-de-creditos-de-carbono-na-mata-atlantica/",
+      "titulo": "Carbon2Nature desenha projeto de créditos de carbono na Mata Atlântica",
       "topico": "carbono"
     },
     {
-      "assunto": "maringa-politica-municipal-carbono",
-      "id": "19e995a75d8de7ac678a",
-      "link": "https://gmconline.com.br/noticias/politica/maringa-institui-politica-municipal-para-o-mercado-regulado-de-creditos-de-carbono/",
-      "titulo": "Maringá institui política municipal para o mercado regulado de créditos de carbono",
+      "assunto": "cbam-artigo6-precificacao-carbono",
+      "id": "12a03f1cb8142abb254d",
+      "link": "https://opeb.org/2026/12/09/a-precificacao-do-carbono-apos-antalia-artigo-6-cbam-e-as-oportunidades-para-o-brasil/",
+      "titulo": "A precificação do carbono após Antália: Artigo 6, CBAM e as oportunidades para o Brasil",
       "topico": "carbono"
     },
     {
-      "assunto": "eu-ets-reforma",
-      "id": "a3833df410973dacd71d",
-      "link": "https://euobserver.com/254296/meps-agree-on-tougher-eu-emissions-trading-rules-despite-rightwing-split/",
-      "titulo": "MEPs agree on tougher EU emissions trading rules, despite rightwing split",
+      "assunto": "coreia-sul-reserva-mercado-carbono",
+      "id": "94414daf6d8bc1367798",
+      "link": "https://carboncredits.com/south-korea-carbon-market-stability-reserve-ets-prices/",
+      "titulo": "South Korea Drafts Carbon Market Reserve to Stabilize ETS Prices and Boost Green Investment",
       "topico": "carbono"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 10/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 11/12 (manhã)",
   "truncated": {}
 }
