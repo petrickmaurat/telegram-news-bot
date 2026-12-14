@@ -1,7 +1,7 @@
 {
-  "cached": 696,
+  "cached": 4,
   "collection": {
-    "entries": 10371,
+    "entries": 9356,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -18,7 +18,7 @@
       "US": 2
     },
     "carbono": {
-      "BR": 3,
+      "BR": 2,
       "US": 1
     },
     "data_center": {
@@ -27,117 +27,104 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612111028.31035339764@smtp-relay.mailin.fr>",
-    "sent_at": 1796984919.3794434,
-    "status": "enviado"
-  },
-  "generated_at": 1796984861.7277904,
+  "generated_at": 1797243784.115069,
   "google_links_pending": 0,
-  "needs_evaluation": 446,
+  "needs_evaluation": 572,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 624,
-      "insuficiente": 479,
-      "trecho_disponivel": 39
+      "artigo_completo": 287,
+      "insuficiente": 264,
+      "trecho_disponivel": 25
     },
     "selected": {
       "artigo_completo": 10,
-      "artigo_lido_pelo_modelo": 1,
       "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "089283d8557590f06c70c9e8e916d2b3312e91da30c73e5e5c161a568739a996",
+  "request_sha256": "a3c06b95765946851d9637d33e75877931544f04cfad4da9f8c9067555e36ccd",
   "selected": [
     {
-      "assunto": "rn-lei-politica-industrial-datacenters",
-      "id": "1543861b6328eb8145d4",
-      "link": "https://agorarn.com.br/economia/data-centers-politica-industrial-rn-lei/",
-      "titulo": "Data centers entram na nova Política Industrial do RN",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "jll-projecao-mercado-dc-brasil",
-      "id": "4854d364326713e76fc3",
-      "link": "https://valor.globo.com/empresas/coluna/data-center-pode-por-brasil-na-economia-digital.ghtml",
-      "titulo": "Data center pode pôr Brasil na economia digital",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "consumo-energia-dc-2030",
-      "id": "4585bc088e68192f9771",
-      "link": "https://convergenciadigital.com.br/mercado/data-centers-devem-chegar-a-4-do-consumo-nacional-de-energia-eletrica-em-2030/",
-      "titulo": "Data centers devem chegar a 4% do consumo nacional de energia elétrica em 2030",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "baaja-custos-energia-dc",
-      "id": "a3b5ae515601e7f7de03",
-      "link": "https://datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
-      "titulo": "Trump Signs BAAJA, Putting New Power Costs on Data Centers",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "bndes-subsidio-baterias-leilao",
-      "id": "687e24b9ea2a2b390a53",
-      "link": "https://agenciainfra.com/blog/termicas-questionam-baterias-e-atribuem-ao-bndes-precos-baixos-em-leilao/",
-      "titulo": "Térmicas questionam baterias e atribuem ao BNDES preços baixos em leilão",
+      "assunto": "leilao-baterias",
+      "id": "0ac22bf335b186b45edf",
+      "link": "https://industrialinfo.com/news/article/brazil-contracts-217-gw-of-bess-across-68-projects--365421",
+      "titulo": "Brazil Contracts 2.17 GW of BESS Across 68 Projects",
       "topico": "baterias"
     },
     {
-      "assunto": "aneel-leilao-transmissao-bess",
-      "id": "79350b5ba6e69213c5fe",
-      "link": "https://agenciainfra.com/blog/aneel-aprova-edital-de-leilao-de-transmissao-de-r-99-bi-com-baterias/",
-      "titulo": "ANEEL aprova edital de leilão de transmissão de R$ 9,9 bi com baterias",
+      "assunto": "hbess-cemig-senai-itaipu",
+      "id": "726e45fef463bb9962a3",
+      "link": "https://fiesc.com.br/pt-br/imprensa/cemig-senaisc-e-itaipu-parquetec-desenvolvem-solucao-para-armazenamento-de-energia",
+      "titulo": "Cemig, SENAI/SC e Itaipu Parquetec desenvolvem solução para armazenamento de energia",
       "topico": "baterias"
     },
     {
-      "assunto": "bnef-custo-armazenamento-2026",
-      "id": "a12d02dde4832a3dfb32",
-      "link": "https://about.bnef.com/insights/commodities/energy-storage-costs-2026/",
-      "titulo": "Energy Storage System Cost Survey 2026",
+      "assunto": "bateria-fluxo-redox-suica",
+      "id": "9e5ad08dc401980df9c4",
+      "link": "https://dw.com/en/a-giant-battery-that-could-reshape-europes-electricity-grid/video-80139952",
+      "titulo": "A giant battery that could reshape Europe's electricity grid",
       "topico": "baterias"
     },
     {
-      "assunto": "catl-sodio-ion-producao",
-      "id": "68af2f187cd4e4d97f30",
-      "link": "https://wisevoter.com/world/2026/12/10/catl-sodium-ion-energy-storage-production",
-      "titulo": "CATL Begins Sodium-Ion Energy Storage Batch Production With First Units Shipped to Hebei",
+      "assunto": "tarifas-importacao-baterias-eua",
+      "id": "5ef35c194f867cd2dfa1",
+      "link": "https://reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/",
+      "titulo": "US opens tariff probes into imported batteries, storage systems",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce-consultas-decretos-regulamentadores",
-      "id": "61a8085faa47f7f870cd",
-      "link": "https://mattosfilho.com.br/unico/mercado-carbono-consultas-publicas-sbce/",
-      "titulo": "Mercado de carbono: abertas novas consultas públicas sobre decretos regulamentadores do SBCE",
+      "assunto": "sbce-infraestrutura",
+      "id": "ddfefc1cbdeb4f502392",
+      "link": "https://serpro.gov.br/menu/noticias/noticias-2026/infraestrutura-mercado-de-carbono",
+      "titulo": "Serpro desenvolve infraestrutura digital do mercado regulado de carbono brasileiro",
       "topico": "carbono"
     },
     {
-      "assunto": "carbon2nature-mata-atlantica",
-      "id": "79fdff2d61df61a5552f",
-      "link": "https://capitalreset.uol.com.br/carbono/creditos-de-carbono/carbon2nature-planeja-projeto-de-creditos-de-carbono-na-mata-atlantica/",
-      "titulo": "Carbon2Nature desenha projeto de créditos de carbono na Mata Atlântica",
+      "assunto": "carbono-estados-brasil",
+      "id": "ca78b350a70ad12e981d",
+      "link": "https://poder360.com.br/poder-economia/mercado-de-carbono-avanca-nos-estados-antes-de-regulamentacao-federal/",
+      "titulo": "Mercado de carbono avança nos Estados antes de regulamentação federal",
       "topico": "carbono"
     },
     {
-      "assunto": "cbam-artigo6-precificacao-carbono",
-      "id": "12a03f1cb8142abb254d",
-      "link": "https://opeb.org/2026/12/09/a-precificacao-do-carbono-apos-antalia-artigo-6-cbam-e-as-oportunidades-para-o-brasil/",
-      "titulo": "A precificação do carbono após Antália: Artigo 6, CBAM e as oportunidades para o Brasil",
+      "assunto": "ue-ets-reforma",
+      "id": "403bac45c128d7b10ae2",
+      "link": "https://infomoney.com.br/mundo/italia-frustra-tentativa-da-ue-de-reformular-o-mercado-de-carbono/",
+      "titulo": "Itália frustra tentativa da UE de reformular o mercado de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "coreia-sul-reserva-mercado-carbono",
-      "id": "94414daf6d8bc1367798",
-      "link": "https://carboncredits.com/south-korea-carbon-market-stability-reserve-ets-prices/",
-      "titulo": "South Korea Drafts Carbon Market Reserve to Stabilize ETS Prices and Boost Green Investment",
-      "topico": "carbono"
+      "assunto": "redata",
+      "id": "1dd978323c448c23c777",
+      "link": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/13/desconto-data-centers-redata-vence-18-dias-sem-decreto",
+      "titulo": "Desconto a data centers do Redata vence em 18 dias sem decreto",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "energia-nova-data-centers",
+      "id": "7a70e9c24820600b894d",
+      "link": "https://c-level.folha.uol.com.br/ia/2026/12/defendida-por-lula-energia-nova-para-data-centers-ganha-forca-no-mundo-mas-divide-setor-no-brasil.shtml",
+      "titulo": "Defendida por Lula, energia nova para data centers ganha força no mundo, mas divide setor no Brasil",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "licenciamento-data-centers-brasil",
+      "id": "ec8d6c3c983c37be00ee",
+      "link": "https://c-level.folha.uol.com.br/ia/2026/12/megaprojetos-de-data-center-enfrentam-resistencia-pelo-pais-diante-de-vacuo-sobre-licenciamento.shtml",
+      "titulo": "Megaprojetos de data center enfrentam resistência pelo país diante de vácuo sobre licenciamento",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "hawley-moratoria-data-center",
+      "id": "a078372a0f57b3bf857d",
+      "link": "https://tikr.com/pt/blog/hawley-wants-a-one-year-data-center-moratorium-so-far-local-bans-have-stalled-just-2-3-gw-good-news-for-vertiv",
+      "titulo": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+      "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 11/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 14/12 (manhã)",
   "truncated": {}
 }
