@@ -1,7 +1,7 @@
 {
-  "cached": 254,
+  "cached": 484,
   "collection": {
-    "entries": 9424,
+    "entries": 9776,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -18,7 +18,7 @@
       "US": 2
     },
     "carbono": {
-      "BR": 1,
+      "BR": 3,
       "US": 1
     },
     "data_center": {
@@ -27,102 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612151024.94333636353@smtp-relay.mailin.fr>",
-    "sent_at": 1797330282.9160473,
-    "status": "enviado"
-  },
-  "generated_at": 1797330229.6854997,
+  "generated_at": 1797416717.130922,
   "google_links_pending": 0,
-  "needs_evaluation": 494,
+  "needs_evaluation": 463,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 374,
-      "insuficiente": 344,
+      "artigo_completo": 502,
+      "insuficiente": 415,
       "trecho_disponivel": 30
     },
     "selected": {
-      "artigo_completo": 8,
-      "trecho_limitado_final": 2
+      "artigo_completo": 10,
+      "trecho_disponivel": 1,
+      "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "e8110bd62c88ba5f320a781bd1f09047b0f92b134669831844b934658ba2f852",
+  "request_sha256": "01fd6ed7616f36d37d76352b36e7bbb610dfa3b0f468996ec30ba68f2abf828e",
   "selected": [
     {
-      "assunto": "pl-baterias",
-      "id": "628cbdea22d05875163a",
-      "link": "https://agenciainfra.com/blog/relatorio-do-pl-das-baterias-retira-exigencia-de-usinas-a-data-centers/",
-      "titulo": "PL das Baterias: relator retira exigência de novas usinas para data center",
-      "topico": "baterias"
+      "assunto": "redata",
+      "id": "389108b072ddd3a51ca0",
+      "link": "https://agenciainfra.com/blog/gas-natural-nao-e-viavel-para-data-centers-diz-executivo-do-segmento/",
+      "titulo": "Gás natural não é viável para data centers, diz executivo do segmento",
+      "topico": "data_center"
     },
     {
-      "assunto": "leilao-baterias",
-      "id": "c638d647a8626e04fe8b",
-      "link": "https://megawhat.uol.com.br/armazenamento/tecnogera-desiste-de-cautelar-sobre-lance-de-r-1-no-leilao-de-baterias/",
-      "titulo": "Tecnogera desiste de cautelar sobre lance de R$ 1 no leilão de baterias",
-      "topico": "baterias"
+      "assunto": "isa-energia-investimento-rede",
+      "id": "5f95b6c99d22565cc764",
+      "link": "https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47P13X:0/",
+      "titulo": "ISA Energia garante autorizações para investir R$776 mi na rede para atender data centers",
+      "topico": "data_center"
     },
     {
-      "assunto": "solid-state-battery-tech",
-      "id": "207d366fff41081a3a25",
-      "link": "https://autoworldnews.com/articles/40600/20261214/toyota-and-idemitsu-advance-solid-state-battery-mass-production-for-2027.htm",
-      "titulo": "Toyota and Idemitsu Advance Solid-State Battery Mass Production for 2027",
-      "topico": "baterias"
+      "assunto": "campinas-data-center-regulacao",
+      "id": "a00dda695b35ac65957b",
+      "link": "https://diariocampineiro.com.br/mp-amplia-apuracao-sobre-impacto-de-data-centers-prefeitura-elabora-novo-decreto/",
+      "titulo": "MP amplia apuração sobre impacto de data centers; Prefeitura elabora novo decreto",
+      "topico": "data_center"
     },
     {
-      "assunto": "bateria-custo-politica",
-      "id": "9f4964f2a5cd6410b8d8",
-      "link": "https://canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries",
-      "titulo": "California homes and businesses face tax hike for solar and batteries",
-      "topico": "baterias"
+      "assunto": "warren-imposto-data-centers",
+      "id": "9591f64f46af8e6916f9",
+      "link": "https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/",
+      "titulo": "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
+      "topico": "data_center"
     },
     {
-      "assunto": "compensacao-voluntaria-carbono",
-      "id": "3c4b3b6625bbd64fd672",
-      "link": "https://terra.com.br/diversao/musica/alok-passa-a-compensar-emissoes-de-co-de-shows-e-voos-com-a-solvi,da7d5a3e3684ac81c1b7335e2b7a42d9wwmofud9.html",
-      "titulo": "Alok passa a compensar emissões de CO₂ de shows e voos com a Solví",
+      "assunto": "sbce-capacitacao-fase2",
+      "id": "6aaca65bbf974935b370",
+      "link": "https://spacemoney.com.br/economia/legislacao/sbce-capacitacao-verificadores-janeiro/",
+      "titulo": "Fazenda estrutura capacitação do SBCE para janeiro",
       "topico": "carbono"
     },
     {
-      "assunto": "artigo6-paris-creditos",
-      "id": "7bc6d485a4494b155a7c",
-      "link": "https://carbon-pulse.com/581297/",
-      "titulo": "Chile, Switzerland authorise two energy projects under Article 6",
+      "assunto": "mombak-creditos-mclaren",
+      "id": "883cde87d113e92134f2",
+      "link": "https://forbes.com.br/forbes-agro/2026/12/mombak-conclui-entrega-de-creditos-de-carbono-a-mclaren-com-dois-anos-de-antecedencia/",
+      "titulo": "Mombak Conclui Entrega de Créditos de Carbono À McLaren com Dois Anos de Antecedência",
       "topico": "carbono"
     },
     {
-      "assunto": "pl-baterias-exigencia-dc",
-      "id": "6fc9a70ea44d58670608",
-      "link": "https://agenciainfra.com/blog/relatorio-do-pl-das-baterias-retira-exigencia-de-usinas-a-data-centers/",
-      "titulo": "PL das Baterias: relator retira exigência de novas usinas para data center",
-      "topico": "data_center"
+      "assunto": "pf-pantanal-creditos-carbono",
+      "id": "a365cf509e4d8817558a",
+      "link": "https://douradosnews.com.br/noticias/cidades/2026/12/15/pf-mira-apropriacao-ilegal-de-terras-da-uniao-no-pantanal-e-venda-de-creditos-de-carbono.html",
+      "titulo": "PF mira apropriação ilegal de terras da União no Pantanal e venda de créditos de carbono",
+      "topico": "carbono"
     },
     {
-      "assunto": "aneel-conexao-dc",
-      "id": "df7cd79f195b9cbbf6e3",
-      "link": "https://megawhat.uol.com.br/destaques-do-diario/data-center-de-300-mw-em-sp-recebe-autorizacao-para-conexao-a-rede/",
-      "titulo": "Data center de 300 MW em SP recebe autorização para conexão à rede",
-      "topico": "data_center"
+      "assunto": "indonesia-regulamento-carbono-energia",
+      "id": "1630d173e6e05f5a5e6a",
+      "link": "https://ecobiz.asia/indonesia-releases-energy-carbon-trading-regulation-no-13-2026-read-and-download/",
+      "titulo": "Indonesia Releases Energy Carbon Trading Regulation No. 13/2026 – Read and Download",
+      "topico": "carbono"
     },
     {
-      "assunto": "totalenergies-demanda-dc",
-      "id": "e67e83396359e896efdd",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/14/totalenergies-eleva-participao-na-casa-dos-ventos-e-mira-demanda-de-data-centers-no-brasil.ghtml",
-      "titulo": "TotalEnergies eleva participação na Casa dos Ventos e mira demanda de data centers no Brasil",
-      "topico": "data_center"
+      "assunto": "pl-baterias-legislativo",
+      "id": "3a596e0b4eb4c351ef97",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/danilo-forte-altera-pl-das-baterias-novamente-e-recua-em-curtailment-e-adicionalidade/",
+      "titulo": "Danilo Forte altera PL das baterias novamente e recua em curtailment e adicionalidade",
+      "topico": "baterias"
     },
     {
-      "assunto": "ercot-data-center-grid",
-      "id": "e74f3f3bcd5219039546",
-      "link": "https://estadao.com.br/em-alta/internacional/operadora-de-energia-do-texas-bloqueia-acesso-de-18-projetos-de-data-centers-a-rede-do-estado-npr/",
-      "titulo": "Operadora de energia do Texas bloqueia acesso de 18 projetos de data centers à rede do estado",
-      "topico": "data_center"
+      "assunto": "pde-resposta-demanda-baterias",
+      "id": "01b996f1950b34efc4c9",
+      "link": "https://megawhat.uol.com.br/armazenamento/termicas-questionam-resposta-da-demanda-e-baterias-na-ponta/",
+      "titulo": "Térmicas questionam resposta da demanda e baterias na ponta",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "us-armazenamento-q3-precos",
+      "id": "8d8ef8ea88e998150cc9",
+      "link": "https://utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
+      "titulo": "Energy storage up, prices down in Q3: WoodMac/ACP",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "solid-state-battery-producao",
+      "id": "1bc2b63c9d5794e6e842",
+      "link": "https://autonews.gasgoo.com/articles/ev/talent-new-energy-starts-production-at-solid-state-battery-plant-in-qianjiang-hubei-2132720277448220672",
+      "titulo": "Talent New Energy Starts Production at Solid-State Battery Plant in Qianjiang, Hubei",
+      "topico": "baterias"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 15/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 16/12 (manhã)",
   "truncated": {}
 }
