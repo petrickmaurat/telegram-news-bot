@@ -27,6 +27,11 @@
     }
   },
   "delivery_links_ready": true,
+  "email": {
+    "message_id": "<202612171022.91133886274@smtp-relay.mailin.fr>",
+    "sent_at": 1797502945.4530385,
+    "status": "enviado"
+  },
   "generated_at": 1797502898.6712835,
   "google_links_pending": 0,
   "needs_evaluation": 451,
