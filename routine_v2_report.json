@@ -1,7 +1,7 @@
 {
-  "cached": 484,
+  "cached": 575,
   "collection": {
-    "entries": 9776,
+    "entries": 10051,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612161026.34944401510@smtp-relay.mailin.fr>",
-    "sent_at": 1797416773.5752337,
-    "status": "enviado"
-  },
-  "generated_at": 1797416717.130922,
+  "generated_at": 1797502898.6712835,
   "google_links_pending": 0,
-  "needs_evaluation": 463,
+  "needs_evaluation": 451,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 502,
-      "insuficiente": 415,
-      "trecho_disponivel": 30
+      "artigo_completo": 513,
+      "insuficiente": 478,
+      "trecho_disponivel": 35
     },
     "selected": {
-      "artigo_completo": 10,
-      "trecho_disponivel": 1,
-      "trecho_limitado_final": 1
+      "artigo_completo": 9,
+      "artigo_lido_pelo_modelo": 1,
+      "trecho_limitado_final": 2
     }
   },
-  "request_sha256": "01fd6ed7616f36d37d76352b36e7bbb610dfa3b0f468996ec30ba68f2abf828e",
+  "request_sha256": "fdb5551fff49c51ca8154171e7ce57b031ba2c6f75be8edef9386b9794b73429",
   "selected": [
     {
-      "assunto": "redata",
-      "id": "389108b072ddd3a51ca0",
-      "link": "https://agenciainfra.com/blog/gas-natural-nao-e-viavel-para-data-centers-diz-executivo-do-segmento/",
-      "titulo": "Gás natural não é viável para data centers, diz executivo do segmento",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "isa-energia-investimento-rede",
-      "id": "5f95b6c99d22565cc764",
-      "link": "https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47P13X:0/",
-      "titulo": "ISA Energia garante autorizações para investir R$776 mi na rede para atender data centers",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "campinas-data-center-regulacao",
-      "id": "a00dda695b35ac65957b",
-      "link": "https://diariocampineiro.com.br/mp-amplia-apuracao-sobre-impacto-de-data-centers-prefeitura-elabora-novo-decreto/",
-      "titulo": "MP amplia apuração sobre impacto de data centers; Prefeitura elabora novo decreto",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "warren-imposto-data-centers",
-      "id": "9591f64f46af8e6916f9",
-      "link": "https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/",
-      "titulo": "Exclusive: Warren to File Bill to Tax Data Centers For Energy Use",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "sbce-capacitacao-fase2",
-      "id": "6aaca65bbf974935b370",
-      "link": "https://spacemoney.com.br/economia/legislacao/sbce-capacitacao-verificadores-janeiro/",
-      "titulo": "Fazenda estrutura capacitação do SBCE para janeiro",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "mombak-creditos-mclaren",
-      "id": "883cde87d113e92134f2",
-      "link": "https://forbes.com.br/forbes-agro/2026/12/mombak-conclui-entrega-de-creditos-de-carbono-a-mclaren-com-dois-anos-de-antecedencia/",
-      "titulo": "Mombak Conclui Entrega de Créditos de Carbono À McLaren com Dois Anos de Antecedência",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "pf-pantanal-creditos-carbono",
-      "id": "a365cf509e4d8817558a",
-      "link": "https://douradosnews.com.br/noticias/cidades/2026/12/15/pf-mira-apropriacao-ilegal-de-terras-da-uniao-no-pantanal-e-venda-de-creditos-de-carbono.html",
-      "titulo": "PF mira apropriação ilegal de terras da União no Pantanal e venda de créditos de carbono",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "indonesia-regulamento-carbono-energia",
-      "id": "1630d173e6e05f5a5e6a",
-      "link": "https://ecobiz.asia/indonesia-releases-energy-carbon-trading-regulation-no-13-2026-read-and-download/",
-      "titulo": "Indonesia Releases Energy Carbon Trading Regulation No. 13/2026 – Read and Download",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "pl-baterias-legislativo",
-      "id": "3a596e0b4eb4c351ef97",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/danilo-forte-altera-pl-das-baterias-novamente-e-recua-em-curtailment-e-adicionalidade/",
-      "titulo": "Danilo Forte altera PL das baterias novamente e recua em curtailment e adicionalidade",
+      "assunto": "pl-baterias-rateio-custo",
+      "id": "147ee154655745e692e6",
+      "link": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-incluso-de-consumidores-em-rateio-de-custos-de-sistemas-de-energia-em-baterias.ghtml",
+      "titulo": "Câmara aprova inclusão de consumidores em rateio de custos de sistemas de energia em baterias",
       "topico": "baterias"
     },
     {
-      "assunto": "pde-resposta-demanda-baterias",
-      "id": "01b996f1950b34efc4c9",
-      "link": "https://megawhat.uol.com.br/armazenamento/termicas-questionam-resposta-da-demanda-e-baterias-na-ponta/",
-      "titulo": "Térmicas questionam resposta da demanda e baterias na ponta",
+      "assunto": "pl-baterias-industria-rejeicao",
+      "id": "7d27df2ea4191b1dc993",
+      "link": "https://megawhat.uol.com.br/politica-energetica/industria-pede-que-congresso-rejeite-pls-das-baterias-e-das-termicas/",
+      "titulo": "Indústria pede que Congresso rejeite PLs das Baterias e das Térmicas",
       "topico": "baterias"
     },
     {
-      "assunto": "us-armazenamento-q3-precos",
-      "id": "8d8ef8ea88e998150cc9",
-      "link": "https://utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
-      "titulo": "Energy storage up, prices down in Q3: WoodMac/ACP",
+      "assunto": "gm-ford-corrida-custo-baterias-china",
+      "id": "37279c6a5c1ba9f42b1d",
+      "link": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/gm-e-ford-investem-em-novas-baterias-para-enfrentar-lideranca-chinesa.shtml",
+      "titulo": "GM e Ford investem em novas baterias para enfrentar liderança chinesa",
       "topico": "baterias"
     },
     {
-      "assunto": "solid-state-battery-producao",
-      "id": "1bc2b63c9d5794e6e842",
-      "link": "https://autonews.gasgoo.com/articles/ev/talent-new-energy-starts-production-at-solid-state-battery-plant-in-qianjiang-hubei-2132720277448220672",
-      "titulo": "Talent New Energy Starts Production at Solid-State Battery Plant in Qianjiang, Hubei",
+      "assunto": "amprius-manufatura-eua-baterias",
+      "id": "3358a26cb5a5577bae40",
+      "link": "https://markets.ft.com/data/announce/detail?dockey=600-202612160830BIZWIRE_USPRX____20261216_BW089544-1",
+      "titulo": "Amprius Advances U.S. Manufacturing for High-Performance, NDAA-Compliant Batteries – Company Announcement",
       "topico": "baterias"
+    },
+    {
+      "assunto": "mme-fatores-emissao-co2",
+      "id": "d03a9a6f87421583f29f",
+      "link": "https://agenciainfra.com/blog/mme-abre-consulta-sobre-fatores-de-emissao-de-co%E2%82%82-no-setor-eletrico/",
+      "titulo": "MME abre consulta sobre fatores de emissão de CO₂ no setor elétrico",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "creditos-carbono-terras-publicas",
+      "id": "40185b94f9024f0c1bbc",
+      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-mma-lancam-relatorio-com-recomendacoes-para-creditos-de-carbono-em-terras-publicas-federais",
+      "titulo": "Fazenda e MMA lançam relatório com recomendações para créditos de carbono em terras públicas federais",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "renovabio-cbios-receita",
+      "id": "b64b48f7d0bf6f383421",
+      "link": "https://canaonline.com.br/conteudo/renovabio-venda-de-creditos-de-carbono-vira-renda-extra-para-as-usinas-em-tempos-de-crise.html",
+      "titulo": "RenovaBio: venda de créditos de carbono vira renda extra para as usinas em tempos de crise",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "chile-suica-artigo6-paris",
+      "id": "92ebc83b50cc4a74255b",
+      "link": "https://carbon-pulse.com/581297/?site=cpp",
+      "titulo": "Chile, Switzerland authorise two energy projects under Article 6",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "minas-regras-ambientais-datacenter",
+      "id": "c3a8e4df621e74ff398a",
+      "link": "https://jmonline.com.br/politica/minas-estuda-regras-ambientais-para-data-centers-como-o-da-zpe-1.694634",
+      "titulo": "Minas estuda regras ambientais para data centers como o da ZPE",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "sergipe-fiscalizacao-datacenter",
+      "id": "e42b16c6a6e38ad4f73f",
+      "link": "https://faxaju.com.br/ministerio-publico-de-contas-de-sergipe-vai-fiscalizar-os-projetos-de-data-centers-em-sergipe/",
+      "titulo": "MINISTÉRIO PÚBLICO DE CONTAS DE SERGIPE VAI FISCALIZAR OS PROJETOS DE DATA CENTERS EM SERGIPE",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "redata-gas-natural-complementar",
+      "id": "c86cc95c90ee72bfe8ec",
+      "link": "https://agenciainfra.com/blog/gas-em-data-centers-seria-complementar-visando-confiabilidade-dizem-agentes/",
+      "titulo": "Gás em data centers seria complementar visando confiabilidade, dizem agentes",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "louisiana-entergy-meta-datacenter",
+      "id": "f71b4656b401cf1aa275",
+      "link": "https://markets.ft.com/data/announce/detail?dockey=600-202612161950PR_NEWS_USPRX____DA22832-1",
+      "titulo": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills – Company Announcement - FT.com",
+      "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 16/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 17/12 (manhã)",
   "truncated": {}
 }
