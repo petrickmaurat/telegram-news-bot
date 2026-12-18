@@ -1,7 +1,7 @@
 {
-  "cached": 575,
+  "cached": 556,
   "collection": {
-    "entries": 10051,
+    "entries": 10115,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612171022.91133886274@smtp-relay.mailin.fr>",
-    "sent_at": 1797502945.4530385,
-    "status": "enviado"
-  },
-  "generated_at": 1797502898.6712835,
+  "generated_at": 1797589107.6975775,
   "google_links_pending": 0,
-  "needs_evaluation": 451,
+  "needs_evaluation": 442,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 513,
-      "insuficiente": 478,
-      "trecho_disponivel": 35
+      "artigo_completo": 530,
+      "insuficiente": 436,
+      "trecho_disponivel": 32
     },
     "selected": {
-      "artigo_completo": 9,
+      "artigo_completo": 7,
       "artigo_lido_pelo_modelo": 1,
-      "trecho_limitado_final": 2
+      "trecho_limitado_final": 4
     }
   },
-  "request_sha256": "fdb5551fff49c51ca8154171e7ce57b031ba2c6f75be8edef9386b9794b73429",
+  "request_sha256": "ae875aa95e2d3d22a6781449f10ca22953d95ab9cace3eacd580b69541c5eab3",
   "selected": [
     {
-      "assunto": "pl-baterias-rateio-custo",
-      "id": "147ee154655745e692e6",
-      "link": "https://valor.globo.com/politica/noticia/2026/12/16/cmara-aprova-incluso-de-consumidores-em-rateio-de-custos-de-sistemas-de-energia-em-baterias.ghtml",
-      "titulo": "Câmara aprova inclusão de consumidores em rateio de custos de sistemas de energia em baterias",
+      "assunto": "pl-baterias-aprovacao-plenario",
+      "id": "60bbf364270ec2ce73dd",
+      "link": "https://agenciainfra.com/blog/camara-aprova-pl-das-baterias-sem-curtailment-e-tarifas-de-transmissao/",
+      "titulo": "Câmara aprova PL das baterias sem curtailment e tarifas de transmissão",
       "topico": "baterias"
     },
     {
-      "assunto": "pl-baterias-industria-rejeicao",
-      "id": "7d27df2ea4191b1dc993",
-      "link": "https://megawhat.uol.com.br/politica-energetica/industria-pede-que-congresso-rejeite-pls-das-baterias-e-das-termicas/",
-      "titulo": "Indústria pede que Congresso rejeite PLs das Baterias e das Térmicas",
+      "assunto": "lrcap-licenciamento-ambiental",
+      "id": "473055ab7c1dfb16d756",
+      "link": "https://megawhat.uol.com.br/armazenamento/licenciamento-ambiental-pode-ser-desafio-para-baterias-vencedoras-do-lrcap/",
+      "titulo": "Licenciamento ambiental pode ser desafio para baterias vencedoras do LRCap",
       "topico": "baterias"
     },
     {
-      "assunto": "gm-ford-corrida-custo-baterias-china",
-      "id": "37279c6a5c1ba9f42b1d",
-      "link": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/gm-e-ford-investem-em-novas-baterias-para-enfrentar-lideranca-chinesa.shtml",
-      "titulo": "GM e Ford investem em novas baterias para enfrentar liderança chinesa",
+      "assunto": "bateria-termica-industrial",
+      "id": "fe1a64c6e242a7658f05",
+      "link": "https://carbon-pulse.com/582876/",
+      "titulo": "INTERVIEW: Heat battery can reduce industrial plant emissions by 20%, curbing EU CBAM exposure",
       "topico": "baterias"
     },
     {
-      "assunto": "amprius-manufatura-eua-baterias",
-      "id": "3358a26cb5a5577bae40",
-      "link": "https://markets.ft.com/data/announce/detail?dockey=600-202612160830BIZWIRE_USPRX____20261216_BW089544-1",
-      "titulo": "Amprius Advances U.S. Manufacturing for High-Performance, NDAA-Compliant Batteries – Company Announcement",
+      "assunto": "catl-pedido-mexico",
+      "id": "62ea9ff650e0acc10ebf",
+      "link": "https://cnevpost.com/2026/12/16/catl-wins-energy-storage-order-mexico/",
+      "titulo": "CATL wins 1.64 GWh energy storage order for Mexico's first GWh-scale project",
       "topico": "baterias"
     },
     {
-      "assunto": "mme-fatores-emissao-co2",
-      "id": "d03a9a6f87421583f29f",
-      "link": "https://agenciainfra.com/blog/mme-abre-consulta-sobre-fatores-de-emissao-de-co%E2%82%82-no-setor-eletrico/",
-      "titulo": "MME abre consulta sobre fatores de emissão de CO₂ no setor elétrico",
+      "assunto": "explicacao-mercado-regulado-carbono",
+      "id": "bca369c36028c0502d28",
+      "link": "https://gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/aprenda/como-funciona-mercado-de-carbono.pdf",
+      "titulo": "O que é o mercado regulado de carbono?",
       "topico": "carbono"
     },
     {
-      "assunto": "creditos-carbono-terras-publicas",
-      "id": "40185b94f9024f0c1bbc",
-      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-mma-lancam-relatorio-com-recomendacoes-para-creditos-de-carbono-em-terras-publicas-federais",
-      "titulo": "Fazenda e MMA lançam relatório com recomendações para créditos de carbono em terras públicas federais",
+      "assunto": "sbce-inclusao-setor-residuos",
+      "id": "0a9fe90507302d73170d",
+      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/na-expocatadores-2026-fazenda-defende-integracao-do-setor-de-residuos-ao-mercado-de-carbono",
+      "titulo": "Na ExpoCatadores 2026, Fazenda defende integração do setor de resíduos ao mercado de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "renovabio-cbios-receita",
-      "id": "b64b48f7d0bf6f383421",
-      "link": "https://canaonline.com.br/conteudo/renovabio-venda-de-creditos-de-carbono-vira-renda-extra-para-as-usinas-em-tempos-de-crise.html",
-      "titulo": "RenovaBio: venda de créditos de carbono vira renda extra para as usinas em tempos de crise",
+      "assunto": "bndes-mata-atlantica-carbono",
+      "id": "0487d65038ee5186fcbd",
+      "link": "https://umsoplaneta.globo.com/financas/noticia/2026/12/16/bndes-b3-e-ics-abrem-consulta-publica-para-acelerar-restauracao-da-mata-atlantica-e-expandir-mercado-de-carbono.ghtml",
+      "titulo": "BNDES, B3 e iCS abrem consulta pública para acelerar restauração da Mata Atlântica e expandir mercado de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "chile-suica-artigo6-paris",
-      "id": "92ebc83b50cc4a74255b",
-      "link": "https://carbon-pulse.com/581297/?site=cpp",
-      "titulo": "Chile, Switzerland authorise two energy projects under Article 6",
+      "assunto": "ue-ets-reforma-crunch",
+      "id": "1b3b21bb04c7a263ca00",
+      "link": "https://ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1",
+      "titulo": "Crunch time for Europe’s carbon market",
       "topico": "carbono"
     },
     {
-      "assunto": "minas-regras-ambientais-datacenter",
-      "id": "c3a8e4df621e74ff398a",
-      "link": "https://jmonline.com.br/politica/minas-estuda-regras-ambientais-para-data-centers-como-o-da-zpe-1.694634",
-      "titulo": "Minas estuda regras ambientais para data centers como o da ZPE",
+      "assunto": "mcom-politica-nacional-datacenters-energia-renovavel",
+      "id": "d6302acd75d7e63ae545",
+      "link": "https://valor.globo.com/politica/noticia/2026/12/17/governo-prepara-nova-poltica-para-atrair-data-centers-e-visa-regies-com-excedente-de-energia-renovvel.ghtml",
+      "titulo": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável",
       "topico": "data_center"
     },
     {
-      "assunto": "sergipe-fiscalizacao-datacenter",
-      "id": "e42b16c6a6e38ad4f73f",
-      "link": "https://faxaju.com.br/ministerio-publico-de-contas-de-sergipe-vai-fiscalizar-os-projetos-de-data-centers-em-sergipe/",
-      "titulo": "MINISTÉRIO PÚBLICO DE CONTAS DE SERGIPE VAI FISCALIZAR OS PROJETOS DE DATA CENTERS EM SERGIPE",
+      "assunto": "epe-painel-demanda-datacenters",
+      "id": "8b22cd4f180880c36988",
+      "link": "https://megawhat.uol.com.br/mercado-energetico/consumo/data-centers-na-distribuicao-podem-demandar-64-gw-ate-2036-aponta-epe/",
+      "titulo": "Data centers na distribuição podem demandar 6,4 GW até 2036, aponta EPE",
       "topico": "data_center"
     },
     {
-      "assunto": "redata-gas-natural-complementar",
-      "id": "c86cc95c90ee72bfe8ec",
-      "link": "https://agenciainfra.com/blog/gas-em-data-centers-seria-complementar-visando-confiabilidade-dizem-agentes/",
-      "titulo": "Gás em data centers seria complementar visando confiabilidade, dizem agentes",
+      "assunto": "mcom-ciberseguranca-dc-cabos-submarinos",
+      "id": "3d8d0b50ed781bdb44d1",
+      "link": "https://datacenterdynamics.com/br/not%C3%ADcias/prote%C3%A7%C3%A3o-de-data-centers-e-cabos-submarinos-ganha-espa%C3%A7o-na-agenda-de-ciberseguran%C3%A7a-do-governo-afirma-ministro-das-comunica%C3%A7%C3%B5es/",
+      "titulo": "Proteção de data centers e cabos submarinos ganha espaço na agenda de cibersegurança do governo, afirma ministro das Comunicações",
       "topico": "data_center"
     },
     {
-      "assunto": "louisiana-entergy-meta-datacenter",
-      "id": "f71b4656b401cf1aa275",
-      "link": "https://markets.ft.com/data/announce/detail?dockey=600-202612161950PR_NEWS_USPRX____DA22832-1",
-      "titulo": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills – Company Announcement - FT.com",
+      "assunto": "nova-orleans-banimento-datacenters",
+      "id": "21e9995ef97304f041a0",
+      "link": "https://axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans",
+      "titulo": "New Orleans moves hyperscale data center ban forward",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 17/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 18/12 (manhã)",
   "truncated": {}
 }
