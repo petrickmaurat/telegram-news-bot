@@ -1,15 +1,17 @@
 {
-  "cached": 556,
+  "cached": 2,
   "collection": {
-    "entries": 10115,
-    "failed": 2,
+    "entries": 9318,
+    "failed": 4,
     "failed_examples": [
       "https://itforum.com.br/feed/",
-      "https://canalsolar.com.br/feed/"
+      "Senado Federal",
+      "https://canalsolar.com.br/feed/",
+      "EPE"
     ],
-    "failure_ratio": 0.0094,
+    "failure_ratio": 0.0188,
     "invalid": 0,
-    "ok": 211,
+    "ok": 209,
     "queries": 213
   },
   "counts": {
@@ -27,117 +29,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612181019.47902439559@smtp-relay.mailin.fr>",
-    "sent_at": 1797589183.9472003,
-    "status": "enviado"
-  },
-  "generated_at": 1797589107.6975775,
+  "generated_at": 1797848488.2836003,
   "google_links_pending": 0,
-  "needs_evaluation": 442,
+  "needs_evaluation": 629,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 530,
-      "insuficiente": 436,
-      "trecho_disponivel": 32
+      "artigo_completo": 246,
+      "insuficiente": 368,
+      "trecho_disponivel": 17
     },
     "selected": {
-      "artigo_completo": 7,
+      "artigo_completo": 8,
       "artigo_lido_pelo_modelo": 1,
-      "trecho_limitado_final": 4
+      "trecho_limitado_final": 3
     }
   },
-  "request_sha256": "ae875aa95e2d3d22a6781449f10ca22953d95ab9cace3eacd580b69541c5eab3",
+  "request_sha256": "a986f369e2f2e1970043603208335ccb5bd2aee171d074eca63fa87da9af2ca9",
   "selected": [
     {
-      "assunto": "pl-baterias-aprovacao-plenario",
-      "id": "60bbf364270ec2ce73dd",
-      "link": "https://agenciainfra.com/blog/camara-aprova-pl-das-baterias-sem-curtailment-e-tarifas-de-transmissao/",
-      "titulo": "Câmara aprova PL das baterias sem curtailment e tarifas de transmissão",
+      "assunto": "pl-baterias",
+      "id": "cff940d9374a736246dd",
+      "link": "https://canalenergia.com.br/clippings/53363273/camara-aprova-divisao-de-custo-de-sistemas-de-baterias-na-conta-de-luz",
+      "titulo": "Câmara aprova divisão de custo de sistemas de baterias na conta de luz",
       "topico": "baterias"
     },
     {
-      "assunto": "lrcap-licenciamento-ambiental",
-      "id": "473055ab7c1dfb16d756",
-      "link": "https://megawhat.uol.com.br/armazenamento/licenciamento-ambiental-pode-ser-desafio-para-baterias-vencedoras-do-lrcap/",
-      "titulo": "Licenciamento ambiental pode ser desafio para baterias vencedoras do LRCap",
+      "assunto": "icms-armazenamento-goias",
+      "id": "51ff3b0d6dc892ec164b",
+      "link": "https://gynnoticias.com.br/politica/goias-adia-cobranca-de-icms-sobre-equipamentos-de-armazenamento-de-energia/6617",
+      "titulo": "Goiás adia cobrança de ICMS sobre equipamentos de armazenamento de energia",
       "topico": "baterias"
     },
     {
-      "assunto": "bateria-termica-industrial",
-      "id": "fe1a64c6e242a7658f05",
-      "link": "https://carbon-pulse.com/582876/",
-      "titulo": "INTERVIEW: Heat battery can reduce industrial plant emissions by 20%, curbing EU CBAM exposure",
+      "assunto": "catl-pentagono-disputa",
+      "id": "ff630eed5b7c8eb5386e",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/18/catl-processa-o-pentgono-para-deixar-lista-de-empresas-militares-chinesas.ghtml",
+      "titulo": "CATL processa o Pentágono para deixar lista de empresas militares chinesas",
       "topico": "baterias"
     },
     {
-      "assunto": "catl-pedido-mexico",
-      "id": "62ea9ff650e0acc10ebf",
-      "link": "https://cnevpost.com/2026/12/16/catl-wins-energy-storage-order-mexico/",
-      "titulo": "CATL wins 1.64 GWh energy storage order for Mexico's first GWh-scale project",
+      "assunto": "lyten-northvolt-aquisicao",
+      "id": "b78e5b9492449666d1b5",
+      "link": "https://reuters.com/legal/litigation/us-based-lyten-buy-german-site-bankrupt-battery-maker-northvolt-2026-12-21/",
+      "titulo": "US-based Lyten to buy German site from bankrupt battery maker Northvolt",
       "topico": "baterias"
     },
     {
-      "assunto": "explicacao-mercado-regulado-carbono",
-      "id": "bca369c36028c0502d28",
-      "link": "https://gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/aprenda/como-funciona-mercado-de-carbono.pdf",
-      "titulo": "O que é o mercado regulado de carbono?",
+      "assunto": "carbono-inventario-desmatamento",
+      "id": "ded9ac53e1ab93fd1dd6",
+      "link": "https://valor.globo.com/opiniao/coluna/o-proximo-passo-na-conta-do-carbono.ghtml",
+      "titulo": "O próximo passo na conta do carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "sbce-inclusao-setor-residuos",
-      "id": "0a9fe90507302d73170d",
-      "link": "https://gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/na-expocatadores-2026-fazenda-defende-integracao-do-setor-de-residuos-ao-mercado-de-carbono",
-      "titulo": "Na ExpoCatadores 2026, Fazenda defende integração do setor de resíduos ao mercado de carbono",
+      "assunto": "agencia-reguladora-mercado-carbono",
+      "id": "7dc671ac9ab4332a2da9",
+      "link": "https://comentarios1.folha.uol.com.br/comentarios/6335352.html?skin=folhaonline",
+      "titulo": "Ministério da Fazenda quer criar agência reguladora para gerir mercado de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "bndes-mata-atlantica-carbono",
-      "id": "0487d65038ee5186fcbd",
-      "link": "https://umsoplaneta.globo.com/financas/noticia/2026/12/16/bndes-b3-e-ics-abrem-consulta-publica-para-acelerar-restauracao-da-mata-atlantica-e-expandir-mercado-de-carbono.ghtml",
-      "titulo": "BNDES, B3 e iCS abrem consulta pública para acelerar restauração da Mata Atlântica e expandir mercado de carbono",
+      "assunto": "para-emissao-creditos-carbono",
+      "id": "fe1f2d324a2cdb9bdc38",
+      "link": "https://comentarios1.folha.uol.com.br/comentarios/6293910.html?skin=folhaonline",
+      "titulo": "Helder Barbalho diz que Pará fará 1ª emissão de créditos de carbono e critica Petrobras",
       "topico": "carbono"
     },
     {
-      "assunto": "ue-ets-reforma-crunch",
-      "id": "1b3b21bb04c7a263ca00",
-      "link": "https://ft.com/content/0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388?syn-25a6b1a6=1",
-      "titulo": "Crunch time for Europe’s carbon market",
+      "assunto": "virginia-data-centers-carbono",
+      "id": "889eac6561d18a69e1a2",
+      "link": "https://canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+      "titulo": "Could Virginia make data centers pay for their carbon pollution?",
       "topico": "carbono"
     },
     {
-      "assunto": "mcom-politica-nacional-datacenters-energia-renovavel",
-      "id": "d6302acd75d7e63ae545",
-      "link": "https://valor.globo.com/politica/noticia/2026/12/17/governo-prepara-nova-poltica-para-atrair-data-centers-e-visa-regies-com-excedente-de-energia-renovvel.ghtml",
-      "titulo": "Governo prepara nova política para atrair data centers e visa regiões com excedente de energia renovável",
+      "assunto": "redata",
+      "id": "dba5df5f4617146db6fe",
+      "link": "https://valor.globo.com/legislacao/coluna/producao-nacional-equivalente-no-redata-o-que-falta-esclarecer.ghtml",
+      "titulo": "‘Produção nacional equivalente’ no Redata: o que falta esclarecer",
       "topico": "data_center"
     },
     {
-      "assunto": "epe-painel-demanda-datacenters",
-      "id": "8b22cd4f180880c36988",
-      "link": "https://megawhat.uol.com.br/mercado-energetico/consumo/data-centers-na-distribuicao-podem-demandar-64-gw-ate-2036-aponta-epe/",
-      "titulo": "Data centers na distribuição podem demandar 6,4 GW até 2036, aponta EPE",
+      "assunto": "redata",
+      "id": "deb2b76e6751a2480be6",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/18/setor-de-data-centers-do-brasil-v-perdas-de-us-15-bi-em-investimentos-com-demora-do-redata.ghtml",
+      "titulo": "Setor de data centers do Brasil vê perdas de US$ 15 bi em investimentos com demora do Redata",
       "topico": "data_center"
     },
     {
-      "assunto": "mcom-ciberseguranca-dc-cabos-submarinos",
-      "id": "3d8d0b50ed781bdb44d1",
-      "link": "https://datacenterdynamics.com/br/not%C3%ADcias/prote%C3%A7%C3%A3o-de-data-centers-e-cabos-submarinos-ganha-espa%C3%A7o-na-agenda-de-ciberseguran%C3%A7a-do-governo-afirma-ministro-das-comunica%C3%A7%C3%B5es/",
-      "titulo": "Proteção de data centers e cabos submarinos ganha espaço na agenda de cibersegurança do governo, afirma ministro das Comunicações",
+      "assunto": "sp-decreto-datacenters",
+      "id": "81e9c470a48d534d20cc",
+      "link": "https://datacenterdynamics.com/br/not%C3%ADcias/prefeitura-de-s%C3%A3o-paulo-publica-decreto-com-novas-regras-para-instala%C3%A7%C3%A3o-de-data-centers-na-capital/",
+      "titulo": "Prefeitura de São Paulo publica decreto com novas regras para instalação de data centers na capital",
       "topico": "data_center"
     },
     {
-      "assunto": "nova-orleans-banimento-datacenters",
-      "id": "21e9995ef97304f041a0",
-      "link": "https://axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans",
-      "titulo": "New Orleans moves hyperscale data center ban forward",
+      "assunto": "barcelona-licencas-datacenter",
+      "id": "6acc5a7ca7a55b83b769",
+      "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/barcelona-suspende-temporariamente-concessao-de-licencas-para-novos-centros-de-dados.htm",
+      "titulo": "Barcelona suspende temporariamente concessão de licenças para novos centros de dados",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 18/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 21/12 (manhã)",
   "truncated": {}
 }
