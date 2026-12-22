@@ -1,17 +1,15 @@
 {
-  "cached": 2,
+  "cached": 212,
   "collection": {
-    "entries": 9318,
-    "failed": 4,
+    "entries": 9295,
+    "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
-      "Senado Federal",
-      "https://canalsolar.com.br/feed/",
-      "EPE"
+      "https://canalsolar.com.br/feed/"
     ],
-    "failure_ratio": 0.0188,
+    "failure_ratio": 0.0094,
     "invalid": 0,
-    "ok": 209,
+    "ok": 211,
     "queries": 213
   },
   "counts": {
@@ -29,117 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612211022.32790063710@smtp-relay.mailin.fr>",
-    "sent_at": 1797848547.1380389,
-    "status": "enviado"
-  },
-  "generated_at": 1797848488.2836003,
+  "generated_at": 1797934808.5386713,
   "google_links_pending": 0,
-  "needs_evaluation": 629,
+  "needs_evaluation": 404,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 246,
-      "insuficiente": 368,
-      "trecho_disponivel": 17
+      "artigo_completo": 328,
+      "insuficiente": 269,
+      "trecho_disponivel": 19
     },
     "selected": {
       "artigo_completo": 8,
-      "artigo_lido_pelo_modelo": 1,
-      "trecho_limitado_final": 3
+      "artigo_lido_pelo_modelo": 3,
+      "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "a986f369e2f2e1970043603208335ccb5bd2aee171d074eca63fa87da9af2ca9",
+  "request_sha256": "6201c88b0f3c8242d34046112f4dcb44f8220ff854b35217b58ec4902a42c96d",
   "selected": [
     {
-      "assunto": "pl-baterias",
-      "id": "cff940d9374a736246dd",
-      "link": "https://canalenergia.com.br/clippings/53363273/camara-aprova-divisao-de-custo-de-sistemas-de-baterias-na-conta-de-luz",
-      "titulo": "Câmara aprova divisão de custo de sistemas de baterias na conta de luz",
+      "assunto": "leilao-baterias",
+      "id": "f47e701c58d7deedfcc3",
+      "link": "https://eixos.com.br/politica/baterias-a-879-reais-gas-a-2-420-reais-o-custo-de-separar-as-tecnologias-nos-leiloes-de-capacidade/",
+      "titulo": "Baterias a R$ 879, gás a R$ 2.420: o custo de separar as tecnologias nos leilões de capacidade",
       "topico": "baterias"
     },
     {
-      "assunto": "icms-armazenamento-goias",
-      "id": "51ff3b0d6dc892ec164b",
-      "link": "https://gynnoticias.com.br/politica/goias-adia-cobranca-de-icms-sobre-equipamentos-de-armazenamento-de-energia/6617",
-      "titulo": "Goiás adia cobrança de ICMS sobre equipamentos de armazenamento de energia",
+      "assunto": "guerra-fiscal-baterias-estados",
+      "id": "a4c50ccf353d699badd7",
+      "link": "https://eixos.com.br/politica/no-horizonte-de-2027-uma-nova-guerra-fiscal-entre-os-estados-pela-cadeia-produtiva-do-incipiente-mercado-de-bess/",
+      "titulo": "No horizonte de 2027, uma nova guerra fiscal entre os estados pela cadeia produtiva do incipiente mercado de BESS",
       "topico": "baterias"
     },
     {
-      "assunto": "catl-pentagono-disputa",
-      "id": "ff630eed5b7c8eb5386e",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/18/catl-processa-o-pentgono-para-deixar-lista-de-empresas-militares-chinesas.ghtml",
-      "titulo": "CATL processa o Pentágono para deixar lista de empresas militares chinesas",
+      "assunto": "catl-bateria-sodio-preco",
+      "id": "a09a816061f9c0506dbb",
+      "link": "https://notebookcheck.info/CATL-entrega-primeira-bateria-de-ions-de-sodio-para-a-rede-eletrica-pelo-dobro-do-preco-das-de-LFP-com-o-inverno-como-teste-do-retorno-do-investimento.1485526.0.html",
+      "titulo": "CATL entrega primeira bateria de íons de sódio para a rede elétrica pelo dobro do preço das de LFP, com o inverno como teste do retorno do investimento",
       "topico": "baterias"
     },
     {
-      "assunto": "lyten-northvolt-aquisicao",
-      "id": "b78e5b9492449666d1b5",
-      "link": "https://reuters.com/legal/litigation/us-based-lyten-buy-german-site-bankrupt-battery-maker-northvolt-2026-12-21/",
-      "titulo": "US-based Lyten to buy German site from bankrupt battery maker Northvolt",
+      "assunto": "amprius-financiamento-anodo-silicio",
+      "id": "b90d85deabc9f32ab069",
+      "link": "https://finance.biggo.com/news/06a00621-0191-4952-aea4-e3003d6ac54e",
+      "titulo": "Amprius Technologies Rallies on $75 Million Pentagon Battery Grant",
       "topico": "baterias"
     },
     {
-      "assunto": "carbono-inventario-desmatamento",
-      "id": "ded9ac53e1ab93fd1dd6",
-      "link": "https://valor.globo.com/opiniao/coluna/o-proximo-passo-na-conta-do-carbono.ghtml",
-      "titulo": "O próximo passo na conta do carbono",
+      "assunto": "sbce-multas-regulamentacao",
+      "id": "2151ee828ddc16c2f79f",
+      "link": "https://cidadeseminerais.com.br/economia-e-negocios/mercado-carbono-multas-mineracap-siderurgia/",
+      "titulo": "Mercado de carbono pode impor multas de até 3% do faturamento e pressionar mineração e siderurgia a partir de 2027",
       "topico": "carbono"
     },
     {
-      "assunto": "agencia-reguladora-mercado-carbono",
-      "id": "7dc671ac9ab4332a2da9",
-      "link": "https://comentarios1.folha.uol.com.br/comentarios/6335352.html?skin=folhaonline",
-      "titulo": "Ministério da Fazenda quer criar agência reguladora para gerir mercado de carbono",
+      "assunto": "cemig-mercado-carbono",
+      "id": "5b8998cee9a2170a5744",
+      "link": "https://estadao.com.br/em-alta/estadao-ri/cemig-entra-no-mercado-de-carbono-e-disponibiliza-870-mil-creditos-para-comercializacao/",
+      "titulo": "Cemig entra no mercado de carbono e disponibiliza 870 mil créditos para comercialização",
       "topico": "carbono"
     },
     {
-      "assunto": "para-emissao-creditos-carbono",
-      "id": "fe1f2d324a2cdb9bdc38",
-      "link": "https://comentarios1.folha.uol.com.br/comentarios/6293910.html?skin=folhaonline",
-      "titulo": "Helder Barbalho diz que Pará fará 1ª emissão de créditos de carbono e critica Petrobras",
+      "assunto": "amazonia-carbono-fundiario",
+      "id": "8bbbfee44fa93c22327c",
+      "link": "https://paraterraboa.com/economia/guia-ensina-como-evitar-problemas-que-travam-projetos-de-carbono-na-amazonia/",
+      "titulo": "Guia ensina como evitar problemas que travam projetos de carbono na Amazônia",
       "topico": "carbono"
     },
     {
-      "assunto": "virginia-data-centers-carbono",
-      "id": "889eac6561d18a69e1a2",
-      "link": "https://canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
-      "titulo": "Could Virginia make data centers pay for their carbon pollution?",
+      "assunto": "colombia-imposto-carbono",
+      "id": "17e381c8c4c987db7c38",
+      "link": "https://carbon-pulse.com/583786/",
+      "titulo": "CORRECTION – Colombia approves fully offsettable $12/t carbon tax for 2027, introduces border mechanism",
       "topico": "carbono"
     },
     {
       "assunto": "redata",
-      "id": "dba5df5f4617146db6fe",
-      "link": "https://valor.globo.com/legislacao/coluna/producao-nacional-equivalente-no-redata-o-que-falta-esclarecer.ghtml",
-      "titulo": "‘Produção nacional equivalente’ no Redata: o que falta esclarecer",
+      "id": "c2f01556498661c55041",
+      "link": "https://correiodamanha.com.br/sul-fluminense/economiia/2026/12/345114-geracao-nuclear-e-reconhecida-como-fonte-para-data-centers.html",
+      "titulo": "Geração nuclear é reconhecida como fonte para data centers",
       "topico": "data_center"
     },
     {
-      "assunto": "redata",
-      "id": "deb2b76e6751a2480be6",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/18/setor-de-data-centers-do-brasil-v-perdas-de-us-15-bi-em-investimentos-com-demora-do-redata.ghtml",
-      "titulo": "Setor de data centers do Brasil vê perdas de US$ 15 bi em investimentos com demora do Redata",
+      "assunto": "gargalo-transmissao-energia-datacenters",
+      "id": "2aecdfbabbc1d54e3908",
+      "link": "https://estadao.com.br/economia/gargalo-de-transmissao-de-energia-pode-ameacar-corrida-brasileira-por-datacenters/",
+      "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
       "topico": "data_center"
     },
     {
-      "assunto": "sp-decreto-datacenters",
-      "id": "81e9c470a48d534d20cc",
-      "link": "https://datacenterdynamics.com/br/not%C3%ADcias/prefeitura-de-s%C3%A3o-paulo-publica-decreto-com-novas-regras-para-instala%C3%A7%C3%A3o-de-data-centers-na-capital/",
-      "titulo": "Prefeitura de São Paulo publica decreto com novas regras para instalação de data centers na capital",
+      "assunto": "campinas-data-center-regulacao",
+      "id": "b9060c55e4bff7961cdf",
+      "link": "https://correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/345367-prefeitura-de-campinas-apresenta-decreto-com-regras-ambientais-para-novos-data-centers-nesta-terca.html",
+      "titulo": "Prefeitura de Campinas apresenta decreto com regras ambientais para novos data centers nesta terça",
       "topico": "data_center"
     },
     {
-      "assunto": "barcelona-licencas-datacenter",
-      "id": "6acc5a7ca7a55b83b769",
-      "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/18/barcelona-suspende-temporariamente-concessao-de-licencas-para-novos-centros-de-dados.htm",
-      "titulo": "Barcelona suspende temporariamente concessão de licenças para novos centros de dados",
+      "assunto": "ferc-gasoduto-oracle-jupiter",
+      "id": "80e6fd677a94cf6bb484",
+      "link": "https://datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+      "titulo": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 21/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 22/12 (manhã)",
   "truncated": {}
 }
