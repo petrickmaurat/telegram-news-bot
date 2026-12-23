@@ -1,7 +1,7 @@
 {
-  "cached": 212,
+  "cached": 418,
   "collection": {
-    "entries": 9295,
+    "entries": 9697,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,112 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612221021.59394581203@smtp-relay.mailin.fr>",
-    "sent_at": 1797934865.951678,
-    "status": "enviado"
-  },
-  "generated_at": 1797934808.5386713,
+  "generated_at": 1798021205.800657,
   "google_links_pending": 0,
-  "needs_evaluation": 404,
+  "needs_evaluation": 391,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 328,
-      "insuficiente": 269,
-      "trecho_disponivel": 19
+      "artigo_completo": 424,
+      "insuficiente": 348,
+      "trecho_disponivel": 37
     },
     "selected": {
-      "artigo_completo": 8,
-      "artigo_lido_pelo_modelo": 3,
-      "trecho_limitado_final": 1
+      "artigo_completo": 7,
+      "artigo_lido_pelo_modelo": 1,
+      "trecho_limitado_final": 4
     }
   },
-  "request_sha256": "6201c88b0f3c8242d34046112f4dcb44f8220ff854b35217b58ec4902a42c96d",
+  "request_sha256": "6b27f9b81a9639f034c2cef094f6a275f4d86a1f7b06fc60319dc40e0893e7b9",
   "selected": [
     {
-      "assunto": "leilao-baterias",
-      "id": "f47e701c58d7deedfcc3",
-      "link": "https://eixos.com.br/politica/baterias-a-879-reais-gas-a-2-420-reais-o-custo-de-separar-as-tecnologias-nos-leiloes-de-capacidade/",
-      "titulo": "Baterias a R$ 879, gás a R$ 2.420: o custo de separar as tecnologias nos leilões de capacidade",
+      "assunto": "leilao-baterias-custo-ceara",
+      "id": "556d99d513e1886674b6",
+      "link": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/por-que-os-projetos-de-baterias-de-energia-no-ceara-estao-entre-os-mais-baratos-1.3812664",
+      "titulo": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
       "topico": "baterias"
     },
     {
-      "assunto": "guerra-fiscal-baterias-estados",
-      "id": "a4c50ccf353d699badd7",
-      "link": "https://eixos.com.br/politica/no-horizonte-de-2027-uma-nova-guerra-fiscal-entre-os-estados-pela-cadeia-produtiva-do-incipiente-mercado-de-bess/",
-      "titulo": "No horizonte de 2027, uma nova guerra fiscal entre os estados pela cadeia produtiva do incipiente mercado de BESS",
+      "assunto": "weg-fabrica-baterias",
+      "id": "d2220e3b018518f4b564",
+      "link": "https://estadao.com.br/economia/weg-novo-negocio-fabricacao-baterias-armazenar-energia/",
+      "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
       "topico": "baterias"
     },
     {
-      "assunto": "catl-bateria-sodio-preco",
-      "id": "a09a816061f9c0506dbb",
-      "link": "https://notebookcheck.info/CATL-entrega-primeira-bateria-de-ions-de-sodio-para-a-rede-eletrica-pelo-dobro-do-preco-das-de-LFP-com-o-inverno-como-teste-do-retorno-do-investimento.1485526.0.html",
-      "titulo": "CATL entrega primeira bateria de íons de sódio para a rede elétrica pelo dobro do preço das de LFP, com o inverno como teste do retorno do investimento",
+      "assunto": "uk-mod-fabrica-baterias-drones",
+      "id": "00c414534464bf0d646f",
+      "link": "https://ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1",
+      "titulo": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
       "topico": "baterias"
     },
     {
-      "assunto": "amprius-financiamento-anodo-silicio",
-      "id": "b90d85deabc9f32ab069",
-      "link": "https://finance.biggo.com/news/06a00621-0191-4952-aea4-e3003d6ac54e",
-      "titulo": "Amprius Technologies Rallies on $75 Million Pentagon Battery Grant",
+      "assunto": "catl-sodio-ion-primeiro-embarque",
+      "id": "201df292d4c7c331a405",
+      "link": "https://ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/",
+      "titulo": "CATL ships its first sodium-ion storage systems in China",
       "topico": "baterias"
     },
     {
-      "assunto": "sbce-multas-regulamentacao",
-      "id": "2151ee828ddc16c2f79f",
-      "link": "https://cidadeseminerais.com.br/economia-e-negocios/mercado-carbono-multas-mineracap-siderurgia/",
-      "titulo": "Mercado de carbono pode impor multas de até 3% do faturamento e pressionar mineração e siderurgia a partir de 2027",
+      "assunto": "brasil-ets-cronograma-2027",
+      "id": "ddd2e94de9d6ad602006",
+      "link": "https://carbon-pulse.com/584478/",
+      "titulo": "Brazil assigns dates to key 2027 ETS, carbon coalition milestones",
       "topico": "carbono"
     },
     {
-      "assunto": "cemig-mercado-carbono",
-      "id": "5b8998cee9a2170a5744",
-      "link": "https://estadao.com.br/em-alta/estadao-ri/cemig-entra-no-mercado-de-carbono-e-disponibiliza-870-mil-creditos-para-comercializacao/",
-      "titulo": "Cemig entra no mercado de carbono e disponibiliza 870 mil créditos para comercialização",
+      "assunto": "tocantins-desmatamento-mercado-carbono",
+      "id": "33c7f170aa9780c21970",
+      "link": "https://surgiu.com.br/2026/12/22/tocantins-registra-queda-de-216-no-desmatamento-e-avanca-no-mercado-de-carbono/",
+      "titulo": "Tocantins registra queda de 21,6% no desmatamento e avança no mercado de carbono",
       "topico": "carbono"
     },
     {
-      "assunto": "amazonia-carbono-fundiario",
-      "id": "8bbbfee44fa93c22327c",
-      "link": "https://paraterraboa.com/economia/guia-ensina-como-evitar-problemas-que-travam-projetos-de-carbono-na-amazonia/",
-      "titulo": "Guia ensina como evitar problemas que travam projetos de carbono na Amazônia",
+      "assunto": "seguro-obrigatorio-creditos-carbono",
+      "id": "b8694efab878929f3f61",
+      "link": "https://segs.com.br/seguros/461548-seguro-obrigatorio-para-creditos-de-carbono-greenline-reforca-integridade-dos-ativos-ambientais",
+      "titulo": "Seguro obrigatório para créditos de carbono: Greenline reforça integridade dos ativos ambientais | SEGS...",
       "topico": "carbono"
     },
     {
-      "assunto": "colombia-imposto-carbono",
-      "id": "17e381c8c4c987db7c38",
-      "link": "https://carbon-pulse.com/583786/",
-      "titulo": "CORRECTION – Colombia approves fully offsettable $12/t carbon tax for 2027, introduces border mechanism",
+      "assunto": "ue-ets2-adiamento-leiloes",
+      "id": "ddb180aa9a3f88400711",
+      "link": "https://reuters.com/business/environment/czech-pm-babis-asks-eu-delay-first-auctions-new-carbon-trading-system-2026-12-22/",
+      "titulo": "Czech PM Babis asks EU to delay first auctions of new carbon trading system",
       "topico": "carbono"
     },
     {
-      "assunto": "redata",
-      "id": "c2f01556498661c55041",
-      "link": "https://correiodamanha.com.br/sul-fluminense/economiia/2026/12/345114-geracao-nuclear-e-reconhecida-como-fonte-para-data-centers.html",
-      "titulo": "Geração nuclear é reconhecida como fonte para data centers",
+      "assunto": "ons-rede-sp-limite-transferencia-sul",
+      "id": "dcd47184f1f866e76e26",
+      "link": "https://megawhat.uol.com.br/mercado-energetico/consumo/data-centers-em-sp-podem-limitar-transferencia-de-energia-para-o-sul/",
+      "titulo": "Data centers em SP podem limitar transferência de energia para o Sul",
       "topico": "data_center"
     },
     {
-      "assunto": "gargalo-transmissao-energia-datacenters",
-      "id": "2aecdfbabbc1d54e3908",
-      "link": "https://estadao.com.br/economia/gargalo-de-transmissao-de-energia-pode-ameacar-corrida-brasileira-por-datacenters/",
-      "titulo": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
+      "assunto": "eficiencia-runtime-datacenter-ia",
+      "id": "7803927439541e45ba04",
+      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/brasileiro-desafia-a-corrida-bilionaria-da-ia-um-data-center-pode-fazer-o-trabalho-de-quatro-1.ghtml",
+      "titulo": "Brasileiro desafia a corrida bilionária da IA: um data center pode fazer o trabalho de quatro?",
       "topico": "data_center"
     },
     {
-      "assunto": "campinas-data-center-regulacao",
-      "id": "b9060c55e4bff7961cdf",
-      "link": "https://correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/345367-prefeitura-de-campinas-apresenta-decreto-com-regras-ambientais-para-novos-data-centers-nesta-terca.html",
-      "titulo": "Prefeitura de Campinas apresenta decreto com regras ambientais para novos data centers nesta terça",
+      "assunto": "eua-regra-chips-ia-brasil-datacenters",
+      "id": "e9339399d56e28d0f164",
+      "link": "https://exame.com/revista-exame/chips-sob-licenca/",
+      "titulo": "Regra dos EUA para chips de IA desafia planos do Brasil de virar potência em data centers",
       "topico": "data_center"
     },
     {
-      "assunto": "ferc-gasoduto-oracle-jupiter",
-      "id": "80e6fd677a94cf6bb484",
-      "link": "https://datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
-      "titulo": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+      "assunto": "pjm-halt-data-center-hookups",
+      "id": "ca228fe00ad108616b56",
+      "link": "https://bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+      "titulo": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 22/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 23/12 (manhã)",
   "truncated": {}
 }
