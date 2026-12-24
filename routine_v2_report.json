@@ -1,7 +1,7 @@
 {
-  "cached": 418,
+  "cached": 500,
   "collection": {
-    "entries": 9697,
+    "entries": 9810,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -27,117 +27,111 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612231021.55456029767@smtp-relay.mailin.fr>",
-    "sent_at": 1798021261.4480839,
-    "status": "enviado"
-  },
-  "generated_at": 1798021205.800657,
+  "generated_at": 1798107668.4714658,
   "google_links_pending": 0,
-  "needs_evaluation": 391,
+  "needs_evaluation": 370,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 424,
-      "insuficiente": 348,
-      "trecho_disponivel": 37
+      "artigo_completo": 447,
+      "insuficiente": 385,
+      "trecho_disponivel": 38
     },
     "selected": {
-      "artigo_completo": 7,
-      "artigo_lido_pelo_modelo": 1,
-      "trecho_limitado_final": 4
+      "artigo_completo": 9,
+      "trecho_limitado_final": 3
     }
   },
-  "request_sha256": "6b27f9b81a9639f034c2cef094f6a275f4d86a1f7b06fc60319dc40e0893e7b9",
+  "request_sha256": "2f4def010fc48614596c5d48be8a4d9a6a888f035f04a05eda9badb128cc5301",
   "selected": [
     {
-      "assunto": "leilao-baterias-custo-ceara",
-      "id": "556d99d513e1886674b6",
-      "link": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/por-que-os-projetos-de-baterias-de-energia-no-ceara-estao-entre-os-mais-baratos-1.3812664",
-      "titulo": "Por que os projetos de baterias de energia no Ceará estão entre os mais baratos?",
+      "assunto": "leilao-lrcap-baterias",
+      "id": "1494a16e58a59fd49ad2",
+      "link": "https://megawhat.uol.com.br/armazenamento/baterias-terao-efeito-limitado-nos-cortes-de-geracao-de-energia-diz-fitch/",
+      "titulo": "Baterias terão efeito limitado nos cortes de geração de energia, diz Fitch",
       "topico": "baterias"
     },
     {
-      "assunto": "weg-fabrica-baterias",
-      "id": "d2220e3b018518f4b564",
-      "link": "https://estadao.com.br/economia/weg-novo-negocio-fabricacao-baterias-armazenar-energia/",
-      "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
+      "assunto": "leilao-aracuai-bessin",
+      "id": "e101490ed333b6be89e2",
+      "link": "https://otempo.com.br/economia/2026/12/22/empresa-goiana-com-capital-de-r-10-mil-e-criada-ha-cinco-meses-vence-leilao-de-baterias-em-aracuai",
+      "titulo": "Empresa goiana com capital de R$ 10 mil e criada há cinco meses vence leilão de baterias em Araçuaí",
       "topico": "baterias"
     },
     {
-      "assunto": "uk-mod-fabrica-baterias-drones",
-      "id": "00c414534464bf0d646f",
-      "link": "https://ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1",
-      "titulo": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
+      "assunto": "india-bess-tarifas",
+      "id": "55154f45b18c218b9b25",
+      "link": "https://energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
+      "titulo": "India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says",
       "topico": "baterias"
     },
     {
-      "assunto": "catl-sodio-ion-primeiro-embarque",
-      "id": "201df292d4c7c331a405",
-      "link": "https://ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/",
-      "titulo": "CATL ships its first sodium-ion storage systems in China",
+      "assunto": "sodio-ion-bateria-tech",
+      "id": "64190db33059d32b3215",
+      "link": "https://datacenters.economictimes.indiatimes.com/amp/news/energy-cooling-sustainability/assessing-sodium-ion-battery-chemistry-for-ai-data-center-power-duties/136936940",
+      "titulo": "Assessing sodium-ion battery chemistry for AI data center power duties",
       "topico": "baterias"
     },
     {
-      "assunto": "brasil-ets-cronograma-2027",
-      "id": "ddd2e94de9d6ad602006",
-      "link": "https://carbon-pulse.com/584478/",
-      "titulo": "Brazil assigns dates to key 2027 ETS, carbon coalition milestones",
+      "assunto": "semc-cristina-reis-mandato",
+      "id": "4d94abc457083a2102b5",
+      "link": "https://eixos.com.br/politica/trabuco-mantem-secretaria-do-mercado-de-carbono-com-cristina-reis/",
+      "titulo": "Trabuco mantém secretaria do mercado de carbono com Cristina Reis",
       "topico": "carbono"
     },
     {
-      "assunto": "tocantins-desmatamento-mercado-carbono",
-      "id": "33c7f170aa9780c21970",
-      "link": "https://surgiu.com.br/2026/12/22/tocantins-registra-queda-de-216-no-desmatamento-e-avanca-no-mercado-de-carbono/",
-      "titulo": "Tocantins registra queda de 21,6% no desmatamento e avança no mercado de carbono",
+      "assunto": "icmbio-creditos-carbono-uc",
+      "id": "d7eb226cccf2200c4c96",
+      "link": "https://gov.br/icmbio/pt-br/assuntos/noticias/icmbio-prorroga-consulta-publica-sobre-creditos-de-carbono-e-pagamento-por-servicos-ambientais-em-unidades-de-conservacao",
+      "titulo": "ICMBio prorroga consulta pública sobre créditos de carbono e pagamento por serviços ambientais em unidades de conservação",
       "topico": "carbono"
     },
     {
-      "assunto": "seguro-obrigatorio-creditos-carbono",
-      "id": "b8694efab878929f3f61",
-      "link": "https://segs.com.br/seguros/461548-seguro-obrigatorio-para-creditos-de-carbono-greenline-reforca-integridade-dos-ativos-ambientais",
-      "titulo": "Seguro obrigatório para créditos de carbono: Greenline reforça integridade dos ativos ambientais | SEGS...",
+      "assunto": "fgv-fazenda-parceria-carbono",
+      "id": "623d4e19f770e8f28d78",
+      "link": "https://portal.fgv.br/noticias/retrospectiva-2026-fgv-e-ministerio-da-fazenda-firmam-acordo-para-apoiar-o-mercado",
+      "titulo": "Retrospectiva 2026: FGV e Ministério da Fazenda firmam acordo para apoiar o mercado regulado de carbono no Brasil",
       "topico": "carbono"
     },
     {
-      "assunto": "ue-ets2-adiamento-leiloes",
-      "id": "ddb180aa9a3f88400711",
-      "link": "https://reuters.com/business/environment/czech-pm-babis-asks-eu-delay-first-auctions-new-carbon-trading-system-2026-12-22/",
-      "titulo": "Czech PM Babis asks EU to delay first auctions of new carbon trading system",
+      "assunto": "alberta-mercado-carbono",
+      "id": "d73e99c65bb209e9ffd6",
+      "link": "https://theglobeandmail.com/business/article-alberta-minimum-carbon-price-renewables-pacific-link-pipeline/",
+      "titulo": "Alberta’s plan to shore up its carbon market squeezes renewables, critics warn",
       "topico": "carbono"
     },
     {
-      "assunto": "ons-rede-sp-limite-transferencia-sul",
-      "id": "dcd47184f1f866e76e26",
-      "link": "https://megawhat.uol.com.br/mercado-energetico/consumo/data-centers-em-sp-podem-limitar-transferencia-de-energia-para-o-sul/",
-      "titulo": "Data centers em SP podem limitar transferência de energia para o Sul",
+      "assunto": "redata-demandas-regulacao",
+      "id": "2f5cd657511d17c5f652",
+      "link": "https://eixos.com.br/politica/solucao-para-curtailment-e-gas-no-redata-as-primeiras-demandas-do-setor-de-energia-para-rui-costa/",
+      "titulo": "Solução para curtailment e gás no Redata: as primeiras demandas do setor de energia para Rui Costa",
       "topico": "data_center"
     },
     {
-      "assunto": "eficiencia-runtime-datacenter-ia",
-      "id": "7803927439541e45ba04",
-      "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/brasileiro-desafia-a-corrida-bilionaria-da-ia-um-data-center-pode-fazer-o-trabalho-de-quatro-1.ghtml",
-      "titulo": "Brasileiro desafia a corrida bilionária da IA: um data center pode fazer o trabalho de quatro?",
+      "assunto": "zpe-pecem-autorizacao",
+      "id": "dc229e6ba13ea452a52f",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/data-center-e-hidrogenio-verde-integram-projetos-de-r-202-bi-em-zpes/",
+      "titulo": "Data center e hidrogênio verde integram projetos de R$ 202 bi em ZPEs",
       "topico": "data_center"
     },
     {
-      "assunto": "eua-regra-chips-ia-brasil-datacenters",
-      "id": "e9339399d56e28d0f164",
-      "link": "https://exame.com/revista-exame/chips-sob-licenca/",
-      "titulo": "Regra dos EUA para chips de IA desafia planos do Brasil de virar potência em data centers",
+      "assunto": "pecem-impasse-ambiental",
+      "id": "fb899a303fd4fe522dd5",
+      "link": "https://megawhat.uol.com.br/noticias/data-center-no-pecem-esbarra-em-impasse-ambiental-e-regulatorio/",
+      "titulo": "Data center no Pecém esbarra em impasse ambiental e regulatório",
       "topico": "data_center"
     },
     {
-      "assunto": "pjm-halt-data-center-hookups",
-      "id": "ca228fe00ad108616b56",
-      "link": "https://bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
-      "titulo": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "assunto": "ny-hochul-data-center-moratorium",
+      "id": "ca947718c8227b430be1",
+      "link": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
+      "titulo": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
       "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 23/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 24/12 (manhã)",
   "truncated": {}
 }
