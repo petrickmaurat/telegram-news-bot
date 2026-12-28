@@ -1,9 +1,9 @@
 {
-  "generated_at": 1798193023.4037051,
+  "generated_at": 1798452205.44782,
   "status": "network_ready",
   "targets": [
     {
-      "bytes": 150842,
+      "bytes": 152412,
       "group": "buscador",
       "name": "google_news",
       "ok": true,
@@ -19,7 +19,7 @@
       "url": "https://megawhat.uol.com.br/feed/"
     },
     {
-      "bytes": 13911,
+      "bytes": 13991,
       "group": "rss_direto",
       "name": "data_center_dynamics",
       "ok": true,
