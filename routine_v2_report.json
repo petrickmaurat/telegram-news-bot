@@ -1,7 +1,7 @@
 {
-  "cached": 479,
+  "cached": 4,
   "collection": {
-    "entries": 9483,
+    "entries": 8618,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -18,7 +18,7 @@
       "US": 2
     },
     "carbono": {
-      "BR": 3,
+      "BR": 2,
       "US": 1
     },
     "data_center": {
@@ -27,117 +27,104 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612251018.72649161701@smtp-relay.mailin.fr>",
-    "sent_at": 1798193921.0910141,
-    "status": "enviado"
-  },
-  "generated_at": 1798193865.4323776,
+  "generated_at": 1798452939.4921172,
   "google_links_pending": 0,
-  "needs_evaluation": 261,
+  "needs_evaluation": 336,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 384,
-      "insuficiente": 334,
-      "trecho_disponivel": 22
+      "artigo_completo": 206,
+      "insuficiente": 126,
+      "trecho_disponivel": 8
     },
     "selected": {
-      "artigo_completo": 8,
-      "artigo_lido_pelo_modelo": 2,
-      "trecho_limitado_final": 2
+      "artigo_completo": 10,
+      "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "c9ae9cc03f3da6de6eb14b319c5b8da3a72f77cf0de1ce2aefeabf100b4fde73",
+  "request_sha256": "d9537dd50bf5378f9a1dc4554d3278c100556a6b45bf72954f3ead9cacd76101",
   "selected": [
     {
-      "assunto": "pl-senado-custo-incentivo-baterias",
-      "id": "30a0ed0f949b8d5562b6",
-      "link": "https://noticiasdahora.com.br/politica/alan-rick-apresenta-projeto-para-reduzir-custos-de-baterias-e-incentivar-o-armazenamento-de-energia-solar/",
-      "titulo": "Alan Rick apresenta projeto para reduzir custos de baterias e incentivar o armazenamento de energia solar",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "licenciamento-ambiental-baterias-abees",
-      "id": "cf27988d17daf456b71e",
-      "link": "https://brasilenergia.com.br/brasilenergy/power/storage-association-seeks-environmental-permitting-exemption-for-battery-systems-up-to-20-mwh",
-      "titulo": "Storage Association Seeks Environmental Permitting Exemption For Battery Systems Up To 20 MWh",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "bess-preco-previsao-bnef",
-      "id": "11609bbcdd01555cc76e",
-      "link": "https://ess-news.com/2026/12/23/bnefs-jenny-chase-on-bess-prices-to-fall-build-out-forecasts-match-problems-of-solars-early-days/",
-      "titulo": "BNEF’s Jenny Chase on BESS: Prices to fall, build-out forecasts match problems of solar’s early days",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "catl-nio-celulas-cilindricas",
-      "id": "facf733d78feae231f8f",
-      "link": "https://autotechinsight.spglobal.com/news/5291928/nio-and-catl-sign-battery-cooperation-agreement-for-large-cylindrical-cells",
-      "titulo": "NIO and CATL sign battery cooperation agreement for large cylindrical cells",
-      "topico": "baterias"
-    },
-    {
-      "assunto": "lei-carbono-dois-anos",
-      "id": "fde2c8ac2dca06ff3aa4",
-      "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/24/lei-do-carbono-completa-dois-anos-com-regras-pendentes-1.ghtml",
-      "titulo": "Lei do carbono completa dois anos com regras pendentes",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "estudo-mercado-carbono-institucional",
-      "id": "8cb2bcbbc7c15ee486d2",
-      "link": "https://gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono/cooperacoes-tecnicas/projeto-de-pesquisa_v2.pdf",
-      "titulo": "Projeto Mercado de Carbono no Brasil: evidências econômicas e aprimoramento institucional para a implement",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "introducao-mercado-regulado-carbono",
-      "id": "a1060bbd7bbcf4119f14",
-      "link": "https://imparcial.com.br/noticias/introducao-ao-mercado-regulado-de-carbono,85415",
-      "titulo": "Introdução ao mercado regulado de carbono",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "argentina-lei-mercado-carbono",
-      "id": "6dc8e1c84a791fd9884f",
-      "link": "https://bnamericas.com/en/features/argentina-passes-carbon-market-bill-with-fine-print-and-implementation-deemed-critical",
-      "titulo": "Argentina passes carbon market bill, with fine print and implementation deemed critical",
-      "topico": "carbono"
-    },
-    {
-      "assunto": "czpe-pecem-aprovacao-datacenter",
-      "id": "5c6a25485394c390b5f6",
-      "link": "https://eixos.com.br/transicao-energetica/czpe-aprova-projeto-de-amonia-renovavel-de-r-55-bi-e-autoriza-data-center-no-ceara-alem-de-e-metanol-no-maranhao/",
-      "titulo": "CZPE aprova projeto de amônia renovável de R$ 5,5 bi e autoriza data center no Ceará, além de e-metanol no Maranhão",
+      "assunto": "leis-estaduais-data-center",
+      "id": "adc9a3327ab806f61273",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/28/projetos-de-data-center-mobilizam-legislativos-de-20-estados.ghtml",
+      "titulo": "Projetos de data center mobilizam Legislativos de 20 Estados",
       "topico": "data_center"
     },
     {
-      "assunto": "redata-atraso-decreto",
-      "id": "a8f590e53f40a1e85892",
-      "link": "https://eixos.com.br/gas-natural/mercado-de-gas/redata-a-conta-da-indecisao-chegou/",
-      "titulo": "Redata: a conta da indecisão chegou",
+      "assunto": "axia-venda-campinas",
+      "id": "c0e813905320113f419d",
+      "link": "https://estadao.com.br/estadao-ri/com-venda-de-projeto-em-campinas-axia-quer-ser-facilitadora-de-data-centers-no-brasil/",
+      "titulo": "Com venda de projeto em Campinas, Axia quer ser `facilitadora' de data centers no Brasil",
       "topico": "data_center"
     },
     {
-      "assunto": "oportunidade-datacenters-brasil",
-      "id": "db92d9caa404570e677d",
-      "link": "https://megawhat.uol.com.br/opiniao-da-comunidade/data-centers-o-que-e-problema-la-fora-pode-ser-oportunidade-no-brasil/",
-      "titulo": "Data centers: o que é problema lá fora pode ser oportunidade no Brasil",
+      "assunto": "pesquisa-agua-energia-datacenters",
+      "id": "90566611f860110f2dcd",
+      "link": "https://ofluminense.com.br/niteroi-cantareira-data-centers-pesquisa-uff-agua-energia-governanca-2026/",
+      "titulo": "Pesquisa da UFF alerta para demanda de água e energia dos data centers em Niterói",
       "topico": "data_center"
     },
     {
-      "assunto": "ny-hochul-lei-datacenter",
-      "id": "ca2acc5ca3b751228d27",
-      "link": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
-      "titulo": "Hochul signs new data center protections into law in New York",
+      "assunto": "lame-duck-aprovacoes-datacenters",
+      "id": "1207ca094c2e596e5f98",
+      "link": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
+      "titulo": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
       "topico": "data_center"
+    },
+    {
+      "assunto": "leilao-armazenamento-ceara",
+      "id": "0f8e92cd97e78c128678",
+      "link": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/como-funcionara-sistema-de-baterias-de-energia-do-tamanho-de-dois-campos-de-futebol-no-ceara-1.3813640",
+      "titulo": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "pl-importacao-baterias-alanrick",
+      "id": "242fa3090df88064c99d",
+      "link": "https://clickpetroleoegas.com.br/projeto-no-senado-propoe-zerar-imposto-de-importacao-de-baterias-solares-por-dois-anos-e-preve-ate-r-1-bilhao-em-incentivos-a-industria-nacional-asaf04/",
+      "titulo": "Projeto no Senado propõe zerar imposto de importação de baterias solares por dois anos e prevê até R$ 1 bilhão em incentivos à indústria nacional",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "preco-baterias-bloombergnef",
+      "id": "c167dbf7555c8679c81b",
+      "link": "https://oenergetice.cz/en/energy-storage/battery-prices-rose-for-only-the-second-time-on-record-this-year-for-the-first-time-they-were-higher-in-america-than-in-europe",
+      "titulo": "Battery prices rose for only the second time on record this year. For the first time, they were higher in America than in Europe",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "solid-state-review-2026",
+      "id": "49221b7cfc4d74b265ed",
+      "link": "https://news.metal.com/newscontent/G5JYO6MYATNSUPISX3SK4HQV3US4Y3CCAROTQ3Y-2026-solid-state-battery-review-progress-below-expectations-2027-targeting-demonstration-vehicle-installation-smm-analysis",
+      "titulo": "2026 Solid-State Battery Review: Progress Below Expectations, 2027 Targeting Demonstration Vehicle Installation [SMM Analysis]",
+      "topico": "baterias"
+    },
+    {
+      "assunto": "bolivia-lei-registro-carbono",
+      "id": "cb548505ccfb944ade14",
+      "link": "https://esgnews.com/bolivia-carbon-market-law-1818/",
+      "titulo": "Bolivia’s New Law Puts Carbon Credits on a Public Registry",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "trabuco-secretaria-mercado-carbono",
+      "id": "ec3e304ff18d089c492f",
+      "link": "https://conteudos.xpi.com.br/esg/trabuco-mantem-comando-da-secretaria-do-mercado-de-carbono-cafe-com-esg-24-12/",
+      "titulo": "Trabuco mantém comando da Secretaria do Mercado de Carbono | Café com ESG, 24/12",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "icmbio-consulta-publica-carbono",
+      "id": "817e2765a3c95150daea",
+      "link": "https://omundodiplomatico.com.br/2026/12/25/icmbio-prorroga-consulta-publica-sobre-creditos-de-carbono-e-pagamento-por-servicos-ambientais-em-unidades-de-conservacao/",
+      "titulo": "ICMBio prorroga consulta pública sobre créditos de carbono e pagamento por serviços ambientais em unidades de conservação",
+      "topico": "carbono"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 25/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 28/12 (manhã)",
   "truncated": {}
 }
