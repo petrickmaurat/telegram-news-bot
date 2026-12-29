@@ -1,7 +1,7 @@
 {
-  "cached": 4,
+  "cached": 184,
   "collection": {
-    "entries": 8618,
+    "entries": 8859,
     "failed": 2,
     "failed_examples": [
       "https://itforum.com.br/feed/",
@@ -18,7 +18,7 @@
       "US": 2
     },
     "carbono": {
-      "BR": 2,
+      "BR": 3,
       "US": 1
     },
     "data_center": {
@@ -27,109 +27,111 @@
     }
   },
   "delivery_links_ready": true,
-  "email": {
-    "message_id": "<202612281016.58309760234@smtp-relay.mailin.fr>",
-    "sent_at": 1798452994.8932457,
-    "status": "enviado"
-  },
-  "generated_at": 1798452939.4921172,
+  "generated_at": 1798539339.617399,
   "google_links_pending": 0,
-  "needs_evaluation": 336,
+  "needs_evaluation": 294,
   "note": "A Routine não envia e-mail; o envio ocorre no GitHub Actions.",
   "preview": "/home/user/telegram-news-bot/routine_v2_preview.html",
   "reading": {
     "candidates": {
-      "artigo_completo": 206,
-      "insuficiente": 126,
-      "trecho_disponivel": 8
+      "artigo_completo": 265,
+      "insuficiente": 199,
+      "trecho_disponivel": 14
     },
     "selected": {
-      "artigo_completo": 10,
+      "artigo_completo": 11,
       "trecho_limitado_final": 1
     }
   },
-  "request_sha256": "d9537dd50bf5378f9a1dc4554d3278c100556a6b45bf72954f3ead9cacd76101",
+  "request_sha256": "90e677f845c43432a97b2b3a1878d0e42d85ac352ce159fd5d6bda7e4cfdddb1",
   "selected": [
     {
-      "assunto": "leis-estaduais-data-center",
-      "id": "adc9a3327ab806f61273",
-      "link": "https://valor.globo.com/empresas/noticia/2026/12/28/projetos-de-data-center-mobilizam-legislativos-de-20-estados.ghtml",
-      "titulo": "Projetos de data center mobilizam Legislativos de 20 Estados",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "axia-venda-campinas",
-      "id": "c0e813905320113f419d",
-      "link": "https://estadao.com.br/estadao-ri/com-venda-de-projeto-em-campinas-axia-quer-ser-facilitadora-de-data-centers-no-brasil/",
-      "titulo": "Com venda de projeto em Campinas, Axia quer ser `facilitadora' de data centers no Brasil",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "pesquisa-agua-energia-datacenters",
-      "id": "90566611f860110f2dcd",
-      "link": "https://ofluminense.com.br/niteroi-cantareira-data-centers-pesquisa-uff-agua-energia-governanca-2026/",
-      "titulo": "Pesquisa da UFF alerta para demanda de água e energia dos data centers em Niterói",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "lame-duck-aprovacoes-datacenters",
-      "id": "1207ca094c2e596e5f98",
-      "link": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
-      "titulo": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
-      "topico": "data_center"
-    },
-    {
-      "assunto": "leilao-armazenamento-ceara",
-      "id": "0f8e92cd97e78c128678",
-      "link": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/mariana-lemos/como-funcionara-sistema-de-baterias-de-energia-do-tamanho-de-dois-campos-de-futebol-no-ceara-1.3813640",
-      "titulo": "Como funcionará sistema de baterias de energia do tamanho de dois campos de futebol no Ceará?",
+      "assunto": "pl6584-dedutibilidade-ir-baterias",
+      "id": "aa3d677e1babd32b5601",
+      "link": "https://congressoemfoco.com.br/noticia/132794/senador-propoe-incentivo-fiscal-a-compra-de-baterias-de-energia-solar",
+      "titulo": "Senador propõe incentivo fiscal à compra de baterias de energia solar",
       "topico": "baterias"
     },
     {
-      "assunto": "pl-importacao-baterias-alanrick",
-      "id": "242fa3090df88064c99d",
-      "link": "https://clickpetroleoegas.com.br/projeto-no-senado-propoe-zerar-imposto-de-importacao-de-baterias-solares-por-dois-anos-e-preve-ate-r-1-bilhao-em-incentivos-a-industria-nacional-asaf04/",
-      "titulo": "Projeto no Senado propõe zerar imposto de importação de baterias solares por dois anos e prevê até R$ 1 bilhão em incentivos à indústria nacional",
+      "assunto": "borgwarner-producao-nacional-baterias-onibus",
+      "id": "d43ece41dff0998770da",
+      "link": "https://c-level.folha.uol.com.br/negocios/2026/12/borgwarner-anuncia-producao-nacional-de-novas-baterias-para-onibus-eletricos.shtml",
+      "titulo": "BorgWarner anuncia produção nacional de novas baterias para ônibus elétricos - 28/12/2026 - Negócios",
       "topico": "baterias"
     },
     {
-      "assunto": "preco-baterias-bloombergnef",
-      "id": "c167dbf7555c8679c81b",
-      "link": "https://oenergetice.cz/en/energy-storage/battery-prices-rose-for-only-the-second-time-on-record-this-year-for-the-first-time-they-were-higher-in-america-than-in-europe",
-      "titulo": "Battery prices rose for only the second time on record this year. For the first time, they were higher in America than in Europe",
+      "assunto": "bateria-chinesa-carga-rapida",
+      "id": "daa5d659d88fcf2b16a1",
+      "link": "https://valor.globo.com/empresas/noticia/2026/12/28/bateria-chinesa-faz-carga-completa-em-36-segundos.ghtml",
+      "titulo": "Bateria chinesa faz carga completa em 36 segundos",
       "topico": "baterias"
     },
     {
-      "assunto": "solid-state-review-2026",
-      "id": "49221b7cfc4d74b265ed",
-      "link": "https://news.metal.com/newscontent/G5JYO6MYATNSUPISX3SK4HQV3US4Y3CCAROTQ3Y-2026-solid-state-battery-review-progress-below-expectations-2027-targeting-demonstration-vehicle-installation-smm-analysis",
-      "titulo": "2026 Solid-State Battery Review: Progress Below Expectations, 2027 Targeting Demonstration Vehicle Installation [SMM Analysis]",
+      "assunto": "lg-tesla-contrato-fornecimento-baterias",
+      "id": "2540a67cba3d13d50390",
+      "link": "https://energynow.com/2026/03/lg-to-supply-tesla-with-us4-3-billion-of-batteries/",
+      "titulo": "LG to Supply Tesla With US$4.3 Billion of Batteries - Energy News, Top Headlines, Commentaries, Features & Events",
       "topico": "baterias"
     },
     {
-      "assunto": "bolivia-lei-registro-carbono",
-      "id": "cb548505ccfb944ade14",
-      "link": "https://esgnews.com/bolivia-carbon-market-law-1818/",
-      "titulo": "Bolivia’s New Law Puts Carbon Credits on a Public Registry",
+      "assunto": "sbce-biomassa-silvicultura-datax",
+      "id": "6fbbb7883537e03d3296",
+      "link": "https://piranot.com.br/datax/dados/silvicultura-biomassa-madeira-carbono-2027",
+      "titulo": "Silvicultura, Biomassa e Carbono 2027 | DATAX 3.0",
       "topico": "carbono"
     },
     {
-      "assunto": "trabuco-secretaria-mercado-carbono",
-      "id": "ec3e304ff18d089c492f",
-      "link": "https://conteudos.xpi.com.br/esg/trabuco-mantem-comando-da-secretaria-do-mercado-de-carbono-cafe-com-esg-24-12/",
-      "titulo": "Trabuco mantém comando da Secretaria do Mercado de Carbono | Café com ESG, 24/12",
+      "assunto": "mercado-carbono-agronegocio-mt",
+      "id": "c787676312bef2739e2b",
+      "link": "https://primeirapagina.com.br/meio-ambiente/lavoura-invisivel-como-o-carbono-virou-um-negocio-milionario-no-campo-2/",
+      "titulo": "Lavoura invisível: como o carbono virou um negócio milionário no campo",
       "topico": "carbono"
     },
     {
-      "assunto": "icmbio-consulta-publica-carbono",
-      "id": "817e2765a3c95150daea",
-      "link": "https://omundodiplomatico.com.br/2026/12/25/icmbio-prorroga-consulta-publica-sobre-creditos-de-carbono-e-pagamento-por-servicos-ambientais-em-unidades-de-conservacao/",
-      "titulo": "ICMBio prorroga consulta pública sobre créditos de carbono e pagamento por serviços ambientais em unidades de conservação",
+      "assunto": "rio-iss-neutro-columbia",
+      "id": "eb43c2c8dd3d88d0fe04",
+      "link": "https://riopress.com.br/prefeitura-do-rio-firma-parceria-com-universidade-de-columbia-para-aprimorar-programa-de-creditos-de-carbono/",
+      "titulo": "Prefeitura do Rio firma parceria com Universidade de Columbia para aprimorar programa de créditos de carbono",
       "topico": "carbono"
+    },
+    {
+      "assunto": "cbam-expansao-noruega-islandia",
+      "id": "3dc9100c27de6b348d99",
+      "link": "https://eutoday.net/norway-iceland-eu-carbon-border-mechanism-january-2027/",
+      "titulo": "Europe Extends Its Carbon Border Mechanism to Norway and Iceland",
+      "topico": "carbono"
+    },
+    {
+      "assunto": "aneel-subestacao-data-center-ceara",
+      "id": "f003698c7b733e0ae0c8",
+      "link": "https://megawhat.uol.com.br/destaques-do-diario/casa-dos-ventos-tem-pedido-de-utilidade-publica-negado-para-subestacao-de-data-center-no-ceara/",
+      "titulo": "Casa dos Ventos tem pedido de utilidade pública negado para subestação de data center no Ceará",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "legislativos-estaduais-data-centers",
+      "id": "fab0b63f10af4fbabce1",
+      "link": "https://valor.globo.com/impresso/noticia/2026/12/28/instalacao-de-data-centers-no-pais-mobiliza-governos-de-20-estados.ghtml",
+      "titulo": "Instalação de data centers no país mobiliza governos de 20 Estados",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "campinas-decreto-data-center",
+      "id": "22d27b6ee4d6e8dcb99d",
+      "link": "https://correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/346653-comdema-contesta-decreto-de-data-centers-em-campinas-resposta-da-prefeitura-diverge-do-diario-oficial.html",
+      "titulo": "Comdema contesta decreto de data centers em Campinas; resposta da Prefeitura diverge do Diário Oficial",
+      "topico": "data_center"
+    },
+    {
+      "assunto": "japao-plano-data-centers-ia-energia",
+      "id": "526f40a60d985eb619cb",
+      "link": "https://techtimes.com/articles/333033/20261228/japan-ai-data-center-plan-approved-grid-forecast-covers-only-about-4-15-gw-power-goal.htm",
+      "titulo": "Japan AI Data Center Plan Approved: Grid Forecast Covers Only About 4 of 15 GW Power Goal",
+      "topico": "data_center"
     }
   ],
   "send_enabled": false,
   "status": "pilot_ready",
-  "subject": "Panorama Data Centers, Baterias & Carbono — 28/12 (manhã)",
+  "subject": "Panorama Data Centers, Baterias & Carbono — 29/12 (manhã)",
   "truncated": {}
 }
